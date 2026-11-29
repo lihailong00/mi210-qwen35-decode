@@ -1,0 +1,37 @@
+{
+    "source_repository": "https://github.com/ggml-org/llama.cpp",
+    "source_commit": "33aeb17f85869279e3821f746bc645357139bc2c",
+    "source_tag": "b12720",
+    "models": {
+        "state": "complete",
+        "repository": "ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF",
+        "revision": "f0da1097633dd7c2f5733e4077cff861be122245",
+        "verified": [
+            {
+                "path": "<MODEL_ROOT>/Inkling-2-Mini-GSQ-RCO-GGUF/Inkling-2-Mini-GSQ-RCO-IQ3_S.gguf",
+                "bytes": 11425259648,
+                "sha256": "8a3515374c3cd9b65a1677b17e805bb1e32df8e98756e5f0d2fe1837d62aa4cb",
+                "status": "verified"
+            },
+            {
+                "path": "<MODEL_ROOT>/Inkling-2-Mini-GSQ-RCO-GGUF/dspark-Inkling-2-Mini-BF16.gguf",
+                "bytes": 749372160,
+                "sha256": "04bc541efc0d0f2088838d827f38df2c22fcfea74aa860eb0d8d4153993f18ae",
+                "status": "verified"
+            }
+        ]
+    },
+    "patches": [
+        {
+            "file": "0001-hip-iq3s-migration.patch",
+            "sha256": "f55b323490af9d2f24e66b677fbbd8638f2e1064732f254625850be25c449e3f"
+        },
+        {
+            "file": "0002-dspark-verification-and-packed-draws.patch",
+            "sha256": "90b1cdcd7dbe8b18ba5a2fb19ae07ba42fa2f9fa21923f3ea512c8d0e89e4b30"
+        }
+    ],
+    "original_measured_harness_sha256": "f2266597aa83630f7bf483322974ac6eb7fc63e3c1d9669186ff5c65858c6a9f",
+    "published_harness_changes": "Model, binary and output paths are user-provided. Added argument validation and native_decode_tps reporting. Prompt set, generation settings and server request flow are unchanged. Performance measurements use the original harness.",
+    "public_data": "Machine-specific filesystem prefixes are replaced with placeholders. Response content is represented by SHA-256 hashes; raw timing fields are preserved. No SSH configuration, credentials or model weights are included."
+}

@@ -1,0 +1,9 @@
+{
+    "performance_runs": 15,
+    "all_single_slot_equivalence_checks_passed": true,
+    "operator_cases_passed": 18,
+    "frozen_reference_hashes_passed": 29,
+    "diagnostic_removed_from_production": true,
+    "patch_application_check": true,
+    "multi_slot_equivalence": "not established; see summary note"
+}

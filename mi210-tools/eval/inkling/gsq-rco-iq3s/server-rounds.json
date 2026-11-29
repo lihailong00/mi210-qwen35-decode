@@ -1,0 +1,2247 @@
+[
+    {
+        "name": "final-plain-r1",
+        "responses": [
+            {
+                "prompt": "Write a Python function that parses an ISO-8601 duration string like P3DT4H5M into total seconds, with unit tests.",
+                "completion_tokens": 256,
+                "wall_seconds": 5.411423255922273,
+                "timings": {
+                    "cache_n": 0,
+                    "prompt_n": 45,
+                    "prompt_ms": 310.271,
+                    "prompt_per_token_ms": 6.894911111111112,
+                    "prompt_per_second": 145.0345020965543,
+                    "predicted_n": 256,
+                    "predicted_ms": 5094.25,
+                    "predicted_per_token_ms": 19.977450980392156,
+                    "predicted_per_second": 50.056436178043874
+                },
+                "choices_sha256": "8a4e520c7caacb5d98fe6157ae3b0304ea233b6c361266506cd6646e3ca20fe4"
+            },
+            {
+                "prompt": "Explain how a B+ tree handles insertion when a leaf node overflows. Be concrete and step by step.",
+                "completion_tokens": 256,
+                "wall_seconds": 5.3663165490143,
+                "timings": {
+                    "cache_n": 0,
+                    "prompt_n": 37,
+                    "prompt_ms": 252.292,
+                    "prompt_per_token_ms": 6.818702702702703,
+                    "prompt_per_second": 146.65546271780318,
+                    "predicted_n": 256,
+                    "predicted_ms": 5097.745,
+                    "predicted_per_token_ms": 19.991156862745097,
+                    "predicted_per_second": 50.02211762259587
+                },
+                "choices_sha256": "84bf2cda221b360ca6ad363c519c837721bccfa6117ed95289f222aae4a7ee5b"
+            },
+            {
+                "prompt": "A train leaves at 9:40 and travels 315 km at 84 km/h, then stops 12 minutes, then travels 140 km at 70 km/h. When does it arrive? Show your work.",
+                "completion_tokens": 256,
+                "wall_seconds": 5.384155676001683,
+                "timings": {
+                    "cache_n": 0,
+                    "prompt_n": 64,
+                    "prompt_ms": 266.776,
+                    "prompt_per_token_ms": 4.168375,
+                    "prompt_per_second": 239.90164032746574,
+                    "predicted_n": 256,
+                    "predicted_ms": 5100.587,
+                    "predicted_per_token_ms": 20.002301960784315,
+                    "predicted_per_second": 49.99424576034092
+                },
+                "choices_sha256": "d69846a362ed6df7c3df25107a2c7197d7e6522e1bd34432dd6c6a19c2578439"
+            },
+            {
+                "prompt": "Write a short story (about 300 words) about a lighthouse keeper who finds a message in a bottle.",
+                "completion_tokens": 256,
+                "wall_seconds": 5.36227185302414,
+                "timings": {
+                    "cache_n": 0,
+                    "prompt_n": 39,
+                    "prompt_ms": 253.331,
+                    "prompt_per_token_ms": 6.495666666666667,
+                    "prompt_per_second": 153.94878637040077,
+                    "predicted_n": 256,
+                    "predicted_ms": 5091.98,
+                    "predicted_per_token_ms": 19.968549019607842,
+                    "predicted_per_second": 50.07875129124624
+                },
+                "choices_sha256": "c399b57c332289d3d6c571832450fed36458c65ebac62ad3d84046f56a2c2610"
+            },
+            {
+                "prompt": "用中文解释一下为什么 GPU 上的矩阵乘法要做分块（tiling），并举一个具体的例子。",
+                "completion_tokens": 256,
+                "wall_seconds": 5.372100118082017,
+                "timings": {
+                    "cache_n": 0,
+                    "prompt_n": 46,
+                    "prompt_ms": 258.537,
+                    "prompt_per_token_ms": 5.62036956521739,
+                    "prompt_per_second": 177.92424295168584,
+                    "predicted_n": 256,
+                    "predicted_ms": 5097.081,
+                    "predicted_per_token_ms": 19.988552941176472,
+                    "predicted_per_second": 50.02863403583345
+                },
+                "choices_sha256": "ba29e0715542e6170d90b5f952154a4f51094d002ec300235e4b30be6a2c8f1a"
+            },
+            {
+                "prompt": "Write a bash script that finds the 10 largest files under a directory, skipping .git folders, and prints sizes in human-readable form.",
+                "completion_tokens": 256,
+                "wall_seconds": 5.381074807140976,
+                "timings": {
+                    "cache_n": 0,
+                    "prompt_n": 48,
+                    "prompt_ms": 265.249,
+                    "prompt_per_token_ms": 5.526020833333334,
+                    "prompt_per_second": 180.9620394421845,
+                    "predicted_n": 256,
+                    "predicted_ms": 5098.66,
+                    "predicted_per_token_ms": 19.994745098039214,
+                    "predicted_per_second": 50.013140707558456
+                },
+                "choices_sha256": "e50d03027745c36f64dbb42d651dd08ed9c083be1d3b044eb64b9cefc2b1524a"
+            }
+        ]
+    },
+    {
+        "name": "final-old-k3-r1",
+        "responses": [
+            {
+                "prompt": "Write a Python function that parses an ISO-8601 duration string like P3DT4H5M into total seconds, with unit tests.",
+                "completion_tokens": 256,
+                "wall_seconds": 6.709102398017421,
+                "timings": {
+                    "cache_n": 0,
+                    "prompt_n": 45,
+                    "prompt_ms": 278.123,
+                    "prompt_per_token_ms": 6.180511111111111,
+                    "prompt_per_second": 161.7989163068139,
+                    "predicted_n": 256,
+                    "predicted_ms": 6425.07,
+                    "predicted_per_token_ms": 25.19635294117647,
+                    "predicted_per_second": 39.68828355177453,
+                    "draft_n": 272,
+                    "draft_n_accepted": 163
+                },
+                "choices_sha256": "242639d031e80882adaf0a46c2045f487f5a79363fd6e3b77664dd9f79c95605"
+            },
+            {
+                "prompt": "Explain how a B+ tree handles insertion when a leaf node overflows. Be concrete and step by step.",
+                "completion_tokens": 256,
+                "wall_seconds": 8.262344588059932,
+                "timings": {
+                    "cache_n": 0,
+                    "prompt_n": 37,
+                    "prompt_ms": 269.881,
+                    "prompt_per_token_ms": 7.29408108108108,
+                    "prompt_per_second": 137.09746147376066,
+                    "predicted_n": 256,
+                    "predicted_ms": 7975.519,
+                    "predicted_per_token_ms": 31.276545098039218,
+                    "predicted_per_second": 31.972840889727678,
+                    "draft_n": 339,
+                    "draft_n_accepted": 141
+                },
+                "choices_sha256": "a169467feb44fefeeea5c68183d14b4c623eaae5596b761853d3919bc44a9a69"
+            },
+            {
+                "prompt": "A train leaves at 9:40 and travels 315 km at 84 km/h, then stops 12 minutes, then travels 140 km at 70 km/h. When does it arrive? Show your work.",
+                "completion_tokens": 256,
+                "wall_seconds": 5.924843605142087,
+                "timings": {
+                    "cache_n": 0,
+                    "prompt_n": 64,
+                    "prompt_ms": 289.749,
+                    "prompt_per_token_ms": 4.527328125,
+                    "prompt_per_second": 220.88083134022895,
+                    "predicted_n": 256,
+                    "predicted_ms": 5618.32,
+                    "predicted_per_token_ms": 22.032627450980392,
+                    "predicted_per_second": 45.387233194264475,
+                    "draft_n": 237,
+                    "draft_n_accepted": 175
+                },
+                "choices_sha256": "818f238880e9462492930f5eb3fa45849476e67ec92f5edc6b80db2bd662f3ee"
+            },
+            {
+                "prompt": "Write a short story (about 300 words) about a lighthouse keeper who finds a message in a bottle.",
+                "completion_tokens": 256,
+                "wall_seconds": 9.060432672966272,
+                "timings": {
+                    "cache_n": 0,
+                    "prompt_n": 39,
+                    "prompt_ms": 268.787,
+                    "prompt_per_token_ms": 6.891974358974358,
+                    "prompt_per_second": 145.09630302060742,
+                    "predicted_n": 256,
+                    "predicted_ms": 8774.211,
+                    "predicted_per_token_ms": 34.40867058823529,
+                    "predicted_per_second": 29.06244219565725,
+                    "draft_n": 372,
+                    "draft_n_accepted": 129
+                },
+                "choices_sha256": "58d42cfc1a4c1f7cf687590760fd367c72ecd866109ad0be6c3252a20a8dd58a"
+            },
+            {
+                "prompt": "用中文解释一下为什么 GPU 上的矩阵乘法要做分块（tiling），并举一个具体的例子。",
+                "completion_tokens": 256,
+                "wall_seconds": 8.483957997057587,
+                "timings": {
+                    "cache_n": 0,
+                    "prompt_n": 46,
+                    "prompt_ms": 274.098,
+                    "prompt_per_token_ms": 5.958652173913044,
+                    "prompt_per_second": 167.82318732716035,
+                    "predicted_n": 256,
+                    "predicted_ms": 8192.216,
+                    "predicted_per_token_ms": 32.12633725490196,
+                    "predicted_per_second": 31.1271089531819,
+                    "draft_n": 349,
+                    "draft_n_accepted": 138
+                },
+                "choices_sha256": "1a2382b482501f0bb1035b8b78638048e2613b89e2e4fa456efde16968cd6fbb"
+            },
+            {
+                "prompt": "Write a bash script that finds the 10 largest files under a directory, skipping .git folders, and prints sizes in human-readable form.",
+                "completion_tokens": 256,
+                "wall_seconds": 7.109733988065273,
+                "timings": {
+                    "cache_n": 0,
+                    "prompt_n": 48,
+                    "prompt_ms": 277.736,
+                    "prompt_per_token_ms": 5.7861666666666665,
+                    "prompt_per_second": 172.82599302935162,
+                    "predicted_n": 256,
+                    "predicted_ms": 6814.521,
+                    "predicted_per_token_ms": 26.723611764705883,
+                    "predicted_per_second": 37.4200915955795,
+                    "draft_n": 290,
+                    "draft_n_accepted": 158
+                },
+                "choices_sha256": "c58fa19d58e271ab9e1ff850b8fb8ed85d7cac2e22cc19765a7fe2205db2e03a"
+            }
+        ]
+    },
+    {
+        "name": "final-new-k3-r1",
+        "responses": [
+            {
+                "prompt": "Write a Python function that parses an ISO-8601 duration string like P3DT4H5M into total seconds, with unit tests.",
+                "completion_tokens": 256,
+                "wall_seconds": 4.253351368010044,
+                "timings": {
+                    "cache_n": 0,
+                    "prompt_n": 45,
+                    "prompt_ms": 248.842,
+                    "prompt_per_token_ms": 5.529822222222222,
+                    "prompt_per_second": 180.83763994824025,
+                    "predicted_n": 256,
+                    "predicted_ms": 3997.821,
+                    "predicted_per_token_ms": 15.677729411764705,
+                    "predicted_per_second": 63.78474674078705,
+                    "draft_n": 280,
+                    "draft_n_accepted": 161
+                },
+                "choices_sha256": "8a4e520c7caacb5d98fe6157ae3b0304ea233b6c361266506cd6646e3ca20fe4"
+            },
+            {
+                "prompt": "Explain how a B+ tree handles insertion when a leaf node overflows. Be concrete and step by step.",
+                "completion_tokens": 256,
+                "wall_seconds": 5.56647141603753,
+                "timings": {
+                    "cache_n": 0,
+                    "prompt_n": 37,
+                    "prompt_ms": 241.65,
+                    "prompt_per_token_ms": 6.531081081081081,
+                    "prompt_per_second": 153.1140078626112,
+                    "predicted_n": 256,
+                    "predicted_ms": 5307.531,
+                    "predicted_per_token_ms": 20.81384705882353,
+                    "predicted_per_second": 48.044938409215135,
+                    "draft_n": 375,
+                    "draft_n_accepted": 129
+                },
+                "choices_sha256": "58c4c3857f3f3cc7e30e5479e8e0aa0a7f6628751e8f3b487487873791dc8844"
+            },
+            {
+                "prompt": "A train leaves at 9:40 and travels 315 km at 84 km/h, then stops 12 minutes, then travels 140 km at 70 km/h. When does it arrive? Show your work.",
+                "completion_tokens": 256,
+                "wall_seconds": 3.7761899828910828,
+                "timings": {
+                    "cache_n": 0,
+                    "prompt_n": 64,
+                    "prompt_ms": 261.039,
+                    "prompt_per_token_ms": 4.078734375,
+                    "prompt_per_second": 245.17409276008567,
+                    "predicted_n": 256,
+                    "predicted_ms": 3498.043,
+                    "predicted_per_token_ms": 13.71781568627451,
+                    "predicted_per_second": 72.89790319901728,
+                    "draft_n": 243,
+                    "draft_n_accepted": 173
+                },
+                "choices_sha256": "fdbec76a2193b3ddc954e9a443ff2fa433fe0e66d3a8490c401c069a48d42f73"
+            },
+            {
+                "prompt": "Write a short story (about 300 words) about a lighthouse keeper who finds a message in a bottle.",
+                "completion_tokens": 256,
+                "wall_seconds": 5.32944153319113,
+                "timings": {
+                    "cache_n": 0,
+                    "prompt_n": 39,
+                    "prompt_ms": 241.641,
+                    "prompt_per_token_ms": 6.195923076923076,
+                    "prompt_per_second": 161.3964517610836,
+                    "predicted_n": 256,
+                    "predicted_ms": 5069.817,
+                    "predicted_per_token_ms": 19.881635294117647,
+                    "predicted_per_second": 50.29767346632038,
+                    "draft_n": 356,
+                    "draft_n_accepted": 135
+                },
+                "choices_sha256": "a7c7c1a46614389a65403b12ce4421dc7de5493d2a2e04822d00965d144cbbc7"
+            },
+            {
+                "prompt": "用中文解释一下为什么 GPU 上的矩阵乘法要做分块（tiling），并举一个具体的例子。",
+                "completion_tokens": 256,
+                "wall_seconds": 5.248081750934944,
+                "timings": {
+                    "cache_n": 0,
+                    "prompt_n": 46,
+                    "prompt_ms": 245.734,
+                    "prompt_per_token_ms": 5.3420434782608694,
+                    "prompt_per_second": 187.1942832493672,
+                    "predicted_n": 256,
+                    "predicted_ms": 4985.195,
+                    "predicted_per_token_ms": 19.54978431372549,
+                    "predicted_per_second": 51.1514594714951,
+                    "draft_n": 354,
+                    "draft_n_accepted": 137
+                },
+                "choices_sha256": "d48b3c0e99c3d1766679ac356dcc41d57f836509a485ac909a3a941c7028e481"
+            },
+            {
+                "prompt": "Write a bash script that finds the 10 largest files under a directory, skipping .git folders, and prints sizes in human-readable form.",
+                "completion_tokens": 256,
+                "wall_seconds": 4.682885216083378,
+                "timings": {
+                    "cache_n": 0,
+                    "prompt_n": 48,
+                    "prompt_ms": 250.497,
+                    "prompt_per_token_ms": 5.218687500000001,
+                    "prompt_per_second": 191.6190613061234,
+                    "predicted_n": 256,
+                    "predicted_ms": 4415.361,
+                    "predicted_per_token_ms": 17.315141176470586,
+                    "predicted_per_second": 57.75292212799814,
+                    "draft_n": 310,
+                    "draft_n_accepted": 151
+                },
+                "choices_sha256": "38288034f27186768736c5bc7832d127fd341d6f382b95630b9029d98420aecb"
+            }
+        ]
+    },
+    {
+        "name": "final-old-k2-r1",
+        "responses": [
+            {
+                "prompt": "Write a Python function that parses an ISO-8601 duration string like P3DT4H5M into total seconds, with unit tests.",
+                "completion_tokens": 256,
+                "wall_seconds": 4.253139385022223,
+                "timings": {
+                    "cache_n": 0,
+                    "prompt_n": 45,
+                    "prompt_ms": 277.357,
+                    "prompt_per_token_ms": 6.16348888888889,
+                    "prompt_per_second": 162.24576989223274,
+                    "predicted_n": 256,
+                    "predicted_ms": 3967.192,
+                    "predicted_per_token_ms": 15.55761568627451,
+                    "predicted_per_second": 64.27720160758541,
+                    "draft_n": 214,
+                    "draft_n_accepted": 147
+                },
+                "choices_sha256": "5161ac526888b401301f89d88bb53e3eb6cbf087d89f055ed8396a3c4e4f6340"
+            },
+            {
+                "prompt": "Explain how a B+ tree handles insertion when a leaf node overflows. Be concrete and step by step.",
+                "completion_tokens": 256,
+                "wall_seconds": 5.365210708929226,
+                "timings": {
+                    "cache_n": 0,
+                    "prompt_n": 37,
+                    "prompt_ms": 268.621,
+                    "prompt_per_token_ms": 7.260027027027027,
+                    "prompt_per_second": 137.74053406100046,
+                    "predicted_n": 256,
+                    "predicted_ms": 5079.932,
+                    "predicted_per_token_ms": 19.921301960784312,
+                    "predicted_per_second": 50.19752232903905,
+                    "draft_n": 276,
+                    "draft_n_accepted": 116
+                },
+                "choices_sha256": "2e78098d8a00d33a382dd9a99609013f7b7af06864a58f01798ef6cad7ba5496"
+            },
+            {
+                "prompt": "A train leaves at 9:40 and travels 315 km at 84 km/h, then stops 12 minutes, then travels 140 km at 70 km/h. When does it arrive? Show your work.",
+                "completion_tokens": 256,
+                "wall_seconds": 3.98821057099849,
+                "timings": {
+                    "cache_n": 0,
+                    "prompt_n": 64,
+                    "prompt_ms": 289.078,
+                    "prompt_per_token_ms": 4.51684375,
+                    "prompt_per_second": 221.39353392509983,
+                    "predicted_n": 256,
+                    "predicted_ms": 3682.232,
+                    "predicted_per_token_ms": 14.440125490196078,
+                    "predicted_per_second": 69.2514757353692,
+                    "draft_n": 198,
+                    "draft_n_accepted": 155
+                },
+                "choices_sha256": "d69846a362ed6df7c3df25107a2c7197d7e6522e1bd34432dd6c6a19c2578439"
+            },
+            {
+                "prompt": "Write a short story (about 300 words) about a lighthouse keeper who finds a message in a bottle.",
+                "completion_tokens": 256,
+                "wall_seconds": 4.939420515205711,
+                "timings": {
+                    "cache_n": 0,
+                    "prompt_n": 39,
+                    "prompt_ms": 268.508,
+                    "prompt_per_token_ms": 6.884820512820513,
+                    "prompt_per_second": 145.2470689886335,
+                    "predicted_n": 256,
+                    "predicted_ms": 4653.388,
+                    "predicted_per_token_ms": 18.248580392156864,
+                    "predicted_per_second": 54.79878316615765,
+                    "draft_n": 252,
+                    "draft_n_accepted": 128
+                },
+                "choices_sha256": "914fb6d55d604f12f686243d61fd2652c11f72d8e95b61305278e9b5f6495a48"
+            },
+            {
+                "prompt": "用中文解释一下为什么 GPU 上的矩阵乘法要做分块（tiling），并举一个具体的例子。",
+                "completion_tokens": 256,
+                "wall_seconds": 5.267991530941799,
+                "timings": {
+                    "cache_n": 0,
+                    "prompt_n": 46,
+                    "prompt_ms": 273.182,
+                    "prompt_per_token_ms": 5.938739130434783,
+                    "prompt_per_second": 168.38591122401914,
+                    "predicted_n": 256,
+                    "predicted_ms": 4977.515,
+                    "predicted_per_token_ms": 19.51966666666667,
+                    "predicted_per_second": 51.23038303249714,
+                    "draft_n": 269,
+                    "draft_n_accepted": 119
+                },
+                "choices_sha256": "cac464b9969f65e8e41ccc7ea41284af44c4ed44843ac8a58f888a7f80d36bdf"
+            },
+            {
+                "prompt": "Write a bash script that finds the 10 largest files under a directory, skipping .git folders, and prints sizes in human-readable form.",
+                "completion_tokens": 256,
+                "wall_seconds": 4.230836697854102,
+                "timings": {
+                    "cache_n": 0,
+                    "prompt_n": 48,
+                    "prompt_ms": 277.767,
+                    "prompt_per_token_ms": 5.7868125,
+                    "prompt_per_second": 172.80670490015012,
+                    "predicted_n": 256,
+                    "predicted_ms": 3936.206,
+                    "predicted_per_token_ms": 15.436101960784315,
+                    "predicted_per_second": 64.78319478198041,
+                    "draft_n": 212,
+                    "draft_n_accepted": 148
+                },
+                "choices_sha256": "e50d03027745c36f64dbb42d651dd08ed9c083be1d3b044eb64b9cefc2b1524a"
+            }
+        ]
+    },
+    {
+        "name": "final-new-k2-r1",
+        "responses": [
+            {
+                "prompt": "Write a Python function that parses an ISO-8601 duration string like P3DT4H5M into total seconds, with unit tests.",
+                "completion_tokens": 256,
+                "wall_seconds": 4.2251601428724825,
+                "timings": {
+                    "cache_n": 0,
+                    "prompt_n": 45,
+                    "prompt_ms": 276.739,
+                    "prompt_per_token_ms": 6.149755555555555,
+                    "prompt_per_second": 162.60808921041126,
+                    "predicted_n": 256,
+                    "predicted_ms": 3940.793,
+                    "predicted_per_token_ms": 15.454090196078432,
+                    "predicted_per_second": 64.70778850855653,
+                    "draft_n": 214,
+                    "draft_n_accepted": 147
+                },
+                "choices_sha256": "5161ac526888b401301f89d88bb53e3eb6cbf087d89f055ed8396a3c4e4f6340"
+            },
+            {
+                "prompt": "Explain how a B+ tree handles insertion when a leaf node overflows. Be concrete and step by step.",
+                "completion_tokens": 256,
+                "wall_seconds": 5.331884658895433,
+                "timings": {
+                    "cache_n": 0,
+                    "prompt_n": 37,
+                    "prompt_ms": 268.731,
+                    "prompt_per_token_ms": 7.263,
+                    "prompt_per_second": 137.68415255404105,
+                    "predicted_n": 256,
+                    "predicted_ms": 5046.196,
+                    "predicted_per_token_ms": 19.78900392156863,
+                    "predicted_per_second": 50.53311444898296,
+                    "draft_n": 276,
+                    "draft_n_accepted": 116
+                },
+                "choices_sha256": "2e78098d8a00d33a382dd9a99609013f7b7af06864a58f01798ef6cad7ba5496"
+            },
+            {
+                "prompt": "A train leaves at 9:40 and travels 315 km at 84 km/h, then stops 12 minutes, then travels 140 km at 70 km/h. When does it arrive? Show your work.",
+                "completion_tokens": 256,
+                "wall_seconds": 3.966375036165118,
+                "timings": {
+                    "cache_n": 0,
+                    "prompt_n": 64,
+                    "prompt_ms": 288.325,
+                    "prompt_per_token_ms": 4.505078125,
+                    "prompt_per_second": 221.97173328708922,
+                    "predicted_n": 256,
+                    "predicted_ms": 3660.987,
+                    "predicted_per_token_ms": 14.356811764705883,
+                    "predicted_per_second": 69.6533475808573,
+                    "draft_n": 198,
+                    "draft_n_accepted": 155
+                },
+                "choices_sha256": "d69846a362ed6df7c3df25107a2c7197d7e6522e1bd34432dd6c6a19c2578439"
+            },
+            {
+                "prompt": "Write a short story (about 300 words) about a lighthouse keeper who finds a message in a bottle.",
+                "completion_tokens": 256,
+                "wall_seconds": 4.913002044893801,
+                "timings": {
+                    "cache_n": 0,
+                    "prompt_n": 39,
+                    "prompt_ms": 268.636,
+                    "prompt_per_token_ms": 6.888102564102565,
+                    "prompt_per_second": 145.1778614928751,
+                    "predicted_n": 256,
+                    "predicted_ms": 4626.346,
+                    "predicted_per_token_ms": 18.142533333333333,
+                    "predicted_per_second": 55.119093989079076,
+                    "draft_n": 252,
+                    "draft_n_accepted": 128
+                },
+                "choices_sha256": "914fb6d55d604f12f686243d61fd2652c11f72d8e95b61305278e9b5f6495a48"
+            },
+            {
+                "prompt": "用中文解释一下为什么 GPU 上的矩阵乘法要做分块（tiling），并举一个具体的例子。",
+                "completion_tokens": 256,
+                "wall_seconds": 5.242718377849087,
+                "timings": {
+                    "cache_n": 0,
+                    "prompt_n": 46,
+                    "prompt_ms": 273.604,
+                    "prompt_per_token_ms": 5.947913043478261,
+                    "prompt_per_second": 168.1261969854242,
+                    "predicted_n": 256,
+                    "predicted_ms": 4951.511,
+                    "predicted_per_token_ms": 19.417690196078432,
+                    "predicted_per_second": 51.49943118373361,
+                    "draft_n": 269,
+                    "draft_n_accepted": 119
+                },
+                "choices_sha256": "cac464b9969f65e8e41ccc7ea41284af44c4ed44843ac8a58f888a7f80d36bdf"
+            },
+            {
+                "prompt": "Write a bash script that finds the 10 largest files under a directory, skipping .git folders, and prints sizes in human-readable form.",
+                "completion_tokens": 256,
+                "wall_seconds": 4.212591646937653,
+                "timings": {
+                    "cache_n": 0,
+                    "prompt_n": 48,
+                    "prompt_ms": 277.558,
+                    "prompt_per_token_ms": 5.7824583333333335,
+                    "prompt_per_second": 172.93682761801136,
+                    "predicted_n": 256,
+                    "predicted_ms": 3918.011,
+                    "predicted_per_token_ms": 15.364749019607842,
+                    "predicted_per_second": 65.0840439192233,
+                    "draft_n": 212,
+                    "draft_n_accepted": 148
+                },
+                "choices_sha256": "e50d03027745c36f64dbb42d651dd08ed9c083be1d3b044eb64b9cefc2b1524a"
+            }
+        ]
+    },
+    {
+        "name": "final-new-k2-r2",
+        "responses": [
+            {
+                "prompt": "Write a Python function that parses an ISO-8601 duration string like P3DT4H5M into total seconds, with unit tests.",
+                "completion_tokens": 256,
+                "wall_seconds": 4.218104342930019,
+                "timings": {
+                    "cache_n": 0,
+                    "prompt_n": 45,
+                    "prompt_ms": 277.778,
+                    "prompt_per_token_ms": 6.172844444444445,
+                    "prompt_per_second": 161.99987040010367,
+                    "predicted_n": 256,
+                    "predicted_ms": 3932.602,
+                    "predicted_per_token_ms": 15.42196862745098,
+                    "predicted_per_second": 64.84256479552215,
+                    "draft_n": 214,
+                    "draft_n_accepted": 147
+                },
+                "choices_sha256": "5161ac526888b401301f89d88bb53e3eb6cbf087d89f055ed8396a3c4e4f6340"
+            },
+            {
+                "prompt": "Explain how a B+ tree handles insertion when a leaf node overflows. Be concrete and step by step.",
+                "completion_tokens": 256,
+                "wall_seconds": 5.316111527848989,
+                "timings": {
+                    "cache_n": 0,
+                    "prompt_n": 37,
+                    "prompt_ms": 269.077,
+                    "prompt_per_token_ms": 7.272351351351351,
+                    "prompt_per_second": 137.5071076309012,
+                    "predicted_n": 256,
+                    "predicted_ms": 5029.913,
+                    "predicted_per_token_ms": 19.72514901960784,
+                    "predicted_per_second": 50.69670191114638,
+                    "draft_n": 276,
+                    "draft_n_accepted": 116
+                },
+                "choices_sha256": "2e78098d8a00d33a382dd9a99609013f7b7af06864a58f01798ef6cad7ba5496"
+            },
+            {
+                "prompt": "A train leaves at 9:40 and travels 315 km at 84 km/h, then stops 12 minutes, then travels 140 km at 70 km/h. When does it arrive? Show your work.",
+                "completion_tokens": 256,
+                "wall_seconds": 3.9568478669971228,
+                "timings": {
+                    "cache_n": 0,
+                    "prompt_n": 64,
+                    "prompt_ms": 289.034,
+                    "prompt_per_token_ms": 4.51615625,
+                    "prompt_per_second": 221.42723693406313,
+                    "predicted_n": 256,
+                    "predicted_ms": 3651.004,
+                    "predicted_per_token_ms": 14.317662745098039,
+                    "predicted_per_second": 69.84380186929404,
+                    "draft_n": 198,
+                    "draft_n_accepted": 155
+                },
+                "choices_sha256": "d69846a362ed6df7c3df25107a2c7197d7e6522e1bd34432dd6c6a19c2578439"
+            },
+            {
+                "prompt": "Write a short story (about 300 words) about a lighthouse keeper who finds a message in a bottle.",
+                "completion_tokens": 256,
+                "wall_seconds": 4.895759962964803,
+                "timings": {
+                    "cache_n": 0,
+                    "prompt_n": 39,
+                    "prompt_ms": 268.465,
+                    "prompt_per_token_ms": 6.8837179487179485,
+                    "prompt_per_second": 145.27033319054627,
+                    "predicted_n": 256,
+                    "predicted_ms": 4609.438,
+                    "predicted_per_token_ms": 18.076227450980394,
+                    "predicted_per_second": 55.321277778332195,
+                    "draft_n": 252,
+                    "draft_n_accepted": 128
+                },
+                "choices_sha256": "914fb6d55d604f12f686243d61fd2652c11f72d8e95b61305278e9b5f6495a48"
+            },
+            {
+                "prompt": "用中文解释一下为什么 GPU 上的矩阵乘法要做分块（tiling），并举一个具体的例子。",
+                "completion_tokens": 256,
+                "wall_seconds": 5.22917906800285,
+                "timings": {
+                    "cache_n": 0,
+                    "prompt_n": 46,
+                    "prompt_ms": 274.117,
+                    "prompt_per_token_ms": 5.959065217391305,
+                    "prompt_per_second": 167.81155491997941,
+                    "predicted_n": 256,
+                    "predicted_ms": 4937.952,
+                    "predicted_per_token_ms": 19.364517647058825,
+                    "predicted_per_second": 51.64084219530688,
+                    "draft_n": 269,
+                    "draft_n_accepted": 119
+                },
+                "choices_sha256": "cac464b9969f65e8e41ccc7ea41284af44c4ed44843ac8a58f888a7f80d36bdf"
+            },
+            {
+                "prompt": "Write a bash script that finds the 10 largest files under a directory, skipping .git folders, and prints sizes in human-readable form.",
+                "completion_tokens": 256,
+                "wall_seconds": 4.199459886178374,
+                "timings": {
+                    "cache_n": 0,
+                    "prompt_n": 48,
+                    "prompt_ms": 277.931,
+                    "prompt_per_token_ms": 5.790229166666666,
+                    "prompt_per_second": 172.70473606758515,
+                    "predicted_n": 256,
+                    "predicted_ms": 3904.1,
+                    "predicted_per_token_ms": 15.310196078431373,
+                    "predicted_per_second": 65.31594989882431,
+                    "draft_n": 212,
+                    "draft_n_accepted": 148
+                },
+                "choices_sha256": "e50d03027745c36f64dbb42d651dd08ed9c083be1d3b044eb64b9cefc2b1524a"
+            }
+        ]
+    },
+    {
+        "name": "final-old-k2-r2",
+        "responses": [
+            {
+                "prompt": "Write a Python function that parses an ISO-8601 duration string like P3DT4H5M into total seconds, with unit tests.",
+                "completion_tokens": 256,
+                "wall_seconds": 4.251320519018918,
+                "timings": {
+                    "cache_n": 0,
+                    "prompt_n": 45,
+                    "prompt_ms": 277.802,
+                    "prompt_per_token_ms": 6.1733777777777785,
+                    "prompt_per_second": 161.98587483171465,
+                    "predicted_n": 256,
+                    "predicted_ms": 3965.867,
+                    "predicted_per_token_ms": 15.552419607843138,
+                    "predicted_per_second": 64.29867668280353,
+                    "draft_n": 214,
+                    "draft_n_accepted": 147
+                },
+                "choices_sha256": "5161ac526888b401301f89d88bb53e3eb6cbf087d89f055ed8396a3c4e4f6340"
+            },
+            {
+                "prompt": "Explain how a B+ tree handles insertion when a leaf node overflows. Be concrete and step by step.",
+                "completion_tokens": 256,
+                "wall_seconds": 5.366102973930538,
+                "timings": {
+                    "cache_n": 0,
+                    "prompt_n": 37,
+                    "prompt_ms": 268.943,
+                    "prompt_per_token_ms": 7.2687297297297295,
+                    "prompt_per_second": 137.575620112812,
+                    "predicted_n": 256,
+                    "predicted_ms": 5079.921,
+                    "predicted_per_token_ms": 19.921258823529413,
+                    "predicted_per_second": 50.19763102615178,
+                    "draft_n": 276,
+                    "draft_n_accepted": 116
+                },
+                "choices_sha256": "2e78098d8a00d33a382dd9a99609013f7b7af06864a58f01798ef6cad7ba5496"
+            },
+            {
+                "prompt": "A train leaves at 9:40 and travels 315 km at 84 km/h, then stops 12 minutes, then travels 140 km at 70 km/h. When does it arrive? Show your work.",
+                "completion_tokens": 256,
+                "wall_seconds": 3.990562630817294,
+                "timings": {
+                    "cache_n": 0,
+                    "prompt_n": 64,
+                    "prompt_ms": 289.267,
+                    "prompt_per_token_ms": 4.519796875,
+                    "prompt_per_second": 221.24888079179445,
+                    "predicted_n": 256,
+                    "predicted_ms": 3684.299,
+                    "predicted_per_token_ms": 14.448231372549019,
+                    "predicted_per_second": 69.21262362256701,
+                    "draft_n": 198,
+                    "draft_n_accepted": 155
+                },
+                "choices_sha256": "d69846a362ed6df7c3df25107a2c7197d7e6522e1bd34432dd6c6a19c2578439"
+            },
+            {
+                "prompt": "Write a short story (about 300 words) about a lighthouse keeper who finds a message in a bottle.",
+                "completion_tokens": 256,
+                "wall_seconds": 4.934395306976512,
+                "timings": {
+                    "cache_n": 0,
+                    "prompt_n": 39,
+                    "prompt_ms": 267.903,
+                    "prompt_per_token_ms": 6.869307692307693,
+                    "prompt_per_second": 145.575077546724,
+                    "predicted_n": 256,
+                    "predicted_ms": 4648.478,
+                    "predicted_per_token_ms": 18.22932549019608,
+                    "predicted_per_second": 54.85666491268755,
+                    "draft_n": 252,
+                    "draft_n_accepted": 128
+                },
+                "choices_sha256": "914fb6d55d604f12f686243d61fd2652c11f72d8e95b61305278e9b5f6495a48"
+            },
+            {
+                "prompt": "用中文解释一下为什么 GPU 上的矩阵乘法要做分块（tiling），并举一个具体的例子。",
+                "completion_tokens": 256,
+                "wall_seconds": 5.274503007996827,
+                "timings": {
+                    "cache_n": 0,
+                    "prompt_n": 46,
+                    "prompt_ms": 273.386,
+                    "prompt_per_token_ms": 5.943173913043479,
+                    "prompt_per_second": 168.26026204706895,
+                    "predicted_n": 256,
+                    "predicted_ms": 4983.907,
+                    "predicted_per_token_ms": 19.544733333333333,
+                    "predicted_per_second": 51.1646786346535,
+                    "draft_n": 269,
+                    "draft_n_accepted": 119
+                },
+                "choices_sha256": "cac464b9969f65e8e41ccc7ea41284af44c4ed44843ac8a58f888a7f80d36bdf"
+            },
+            {
+                "prompt": "Write a bash script that finds the 10 largest files under a directory, skipping .git folders, and prints sizes in human-readable form.",
+                "completion_tokens": 256,
+                "wall_seconds": 4.23344990122132,
+                "timings": {
+                    "cache_n": 0,
+                    "prompt_n": 48,
+                    "prompt_ms": 278.74,
+                    "prompt_per_token_ms": 5.807083333333334,
+                    "prompt_per_second": 172.2034871206142,
+                    "predicted_n": 256,
+                    "predicted_ms": 3937.728,
+                    "predicted_per_token_ms": 15.442070588235294,
+                    "predicted_per_second": 64.75815495636063,
+                    "draft_n": 212,
+                    "draft_n_accepted": 148
+                },
+                "choices_sha256": "e50d03027745c36f64dbb42d651dd08ed9c083be1d3b044eb64b9cefc2b1524a"
+            }
+        ]
+    },
+    {
+        "name": "final-new-k3-r2",
+        "responses": [
+            {
+                "prompt": "Write a Python function that parses an ISO-8601 duration string like P3DT4H5M into total seconds, with unit tests.",
+                "completion_tokens": 256,
+                "wall_seconds": 4.2397913781460375,
+                "timings": {
+                    "cache_n": 0,
+                    "prompt_n": 45,
+                    "prompt_ms": 249.65,
+                    "prompt_per_token_ms": 5.547777777777778,
+                    "prompt_per_second": 180.25235329461245,
+                    "predicted_n": 256,
+                    "predicted_ms": 3983.377,
+                    "predicted_per_token_ms": 15.621086274509803,
+                    "predicted_per_second": 64.0160346359383,
+                    "draft_n": 280,
+                    "draft_n_accepted": 161
+                },
+                "choices_sha256": "8a4e520c7caacb5d98fe6157ae3b0304ea233b6c361266506cd6646e3ca20fe4"
+            },
+            {
+                "prompt": "Explain how a B+ tree handles insertion when a leaf node overflows. Be concrete and step by step.",
+                "completion_tokens": 256,
+                "wall_seconds": 5.555868480121717,
+                "timings": {
+                    "cache_n": 0,
+                    "prompt_n": 37,
+                    "prompt_ms": 240.735,
+                    "prompt_per_token_ms": 6.506351351351352,
+                    "prompt_per_second": 153.6959727501194,
+                    "predicted_n": 256,
+                    "predicted_ms": 5297.894,
+                    "predicted_per_token_ms": 20.776054901960784,
+                    "predicted_per_second": 48.132333338492614,
+                    "draft_n": 375,
+                    "draft_n_accepted": 129
+                },
+                "choices_sha256": "58c4c3857f3f3cc7e30e5479e8e0aa0a7f6628751e8f3b487487873791dc8844"
+            },
+            {
+                "prompt": "A train leaves at 9:40 and travels 315 km at 84 km/h, then stops 12 minutes, then travels 140 km at 70 km/h. When does it arrive? Show your work.",
+                "completion_tokens": 256,
+                "wall_seconds": 3.7747706219088286,
+                "timings": {
+                    "cache_n": 0,
+                    "prompt_n": 64,
+                    "prompt_ms": 262.333,
+                    "prompt_per_token_ms": 4.098953125,
+                    "prompt_per_second": 243.96473184845215,
+                    "predicted_n": 256,
+                    "predicted_ms": 3495.927,
+                    "predicted_per_token_ms": 13.709517647058824,
+                    "predicted_per_second": 72.94202653545112,
+                    "draft_n": 243,
+                    "draft_n_accepted": 173
+                },
+                "choices_sha256": "fdbec76a2193b3ddc954e9a443ff2fa433fe0e66d3a8490c401c069a48d42f73"
+            },
+            {
+                "prompt": "Write a short story (about 300 words) about a lighthouse keeper who finds a message in a bottle.",
+                "completion_tokens": 256,
+                "wall_seconds": 5.318201482063159,
+                "timings": {
+                    "cache_n": 0,
+                    "prompt_n": 39,
+                    "prompt_ms": 241.738,
+                    "prompt_per_token_ms": 6.198410256410257,
+                    "prompt_per_second": 161.33168968056327,
+                    "predicted_n": 256,
+                    "predicted_ms": 5058.529,
+                    "predicted_per_token_ms": 19.83736862745098,
+                    "predicted_per_second": 50.4099116561356,
+                    "draft_n": 356,
+                    "draft_n_accepted": 135
+                },
+                "choices_sha256": "a7c7c1a46614389a65403b12ce4421dc7de5493d2a2e04822d00965d144cbbc7"
+            },
+            {
+                "prompt": "用中文解释一下为什么 GPU 上的矩阵乘法要做分块（tiling），并举一个具体的例子。",
+                "completion_tokens": 256,
+                "wall_seconds": 5.245844368124381,
+                "timings": {
+                    "cache_n": 0,
+                    "prompt_n": 46,
+                    "prompt_ms": 247.115,
+                    "prompt_per_token_ms": 5.372065217391304,
+                    "prompt_per_second": 186.14814964692553,
+                    "predicted_n": 256,
+                    "predicted_ms": 4981.48,
+                    "predicted_per_token_ms": 19.53521568627451,
+                    "predicted_per_second": 51.189606301741655,
+                    "draft_n": 354,
+                    "draft_n_accepted": 137
+                },
+                "choices_sha256": "d48b3c0e99c3d1766679ac356dcc41d57f836509a485ac909a3a941c7028e481"
+            },
+            {
+                "prompt": "Write a bash script that finds the 10 largest files under a directory, skipping .git folders, and prints sizes in human-readable form.",
+                "completion_tokens": 256,
+                "wall_seconds": 4.676995407091454,
+                "timings": {
+                    "cache_n": 0,
+                    "prompt_n": 48,
+                    "prompt_ms": 249.94,
+                    "prompt_per_token_ms": 5.207083333333333,
+                    "prompt_per_second": 192.04609106185484,
+                    "predicted_n": 256,
+                    "predicted_ms": 4410.176,
+                    "predicted_per_token_ms": 17.294807843137256,
+                    "predicted_per_second": 57.82082166335311,
+                    "draft_n": 310,
+                    "draft_n_accepted": 151
+                },
+                "choices_sha256": "38288034f27186768736c5bc7832d127fd341d6f382b95630b9029d98420aecb"
+            }
+        ]
+    },
+    {
+        "name": "final-old-k3-r2",
+        "responses": [
+            {
+                "prompt": "Write a Python function that parses an ISO-8601 duration string like P3DT4H5M into total seconds, with unit tests.",
+                "completion_tokens": 256,
+                "wall_seconds": 6.71149116801098,
+                "timings": {
+                    "cache_n": 0,
+                    "prompt_n": 45,
+                    "prompt_ms": 278.098,
+                    "prompt_per_token_ms": 6.179955555555556,
+                    "prompt_per_second": 161.81346144165005,
+                    "predicted_n": 256,
+                    "predicted_ms": 6427.529,
+                    "predicted_per_token_ms": 25.205996078431376,
+                    "predicted_per_second": 39.67309988021835,
+                    "draft_n": 272,
+                    "draft_n_accepted": 163
+                },
+                "choices_sha256": "242639d031e80882adaf0a46c2045f487f5a79363fd6e3b77664dd9f79c95605"
+            },
+            {
+                "prompt": "Explain how a B+ tree handles insertion when a leaf node overflows. Be concrete and step by step.",
+                "completion_tokens": 256,
+                "wall_seconds": 8.264348167227581,
+                "timings": {
+                    "cache_n": 0,
+                    "prompt_n": 37,
+                    "prompt_ms": 269.686,
+                    "prompt_per_token_ms": 7.28881081081081,
+                    "prompt_per_second": 137.19659159170294,
+                    "predicted_n": 256,
+                    "predicted_ms": 7977.401,
+                    "predicted_per_token_ms": 31.28392549019608,
+                    "predicted_per_second": 31.965297971106132,
+                    "draft_n": 339,
+                    "draft_n_accepted": 141
+                },
+                "choices_sha256": "a169467feb44fefeeea5c68183d14b4c623eaae5596b761853d3919bc44a9a69"
+            },
+            {
+                "prompt": "A train leaves at 9:40 and travels 315 km at 84 km/h, then stops 12 minutes, then travels 140 km at 70 km/h. When does it arrive? Show your work.",
+                "completion_tokens": 256,
+                "wall_seconds": 5.928575489902869,
+                "timings": {
+                    "cache_n": 0,
+                    "prompt_n": 64,
+                    "prompt_ms": 289.082,
+                    "prompt_per_token_ms": 4.51690625,
+                    "prompt_per_second": 221.3904705239344,
+                    "predicted_n": 256,
+                    "predicted_ms": 5621.543,
+                    "predicted_per_token_ms": 22.045266666666667,
+                    "predicted_per_second": 45.361211325787245,
+                    "draft_n": 237,
+                    "draft_n_accepted": 175
+                },
+                "choices_sha256": "818f238880e9462492930f5eb3fa45849476e67ec92f5edc6b80db2bd662f3ee"
+            },
+            {
+                "prompt": "Write a short story (about 300 words) about a lighthouse keeper who finds a message in a bottle.",
+                "completion_tokens": 256,
+                "wall_seconds": 9.055073525989428,
+                "timings": {
+                    "cache_n": 0,
+                    "prompt_n": 39,
+                    "prompt_ms": 268.055,
+                    "prompt_per_token_ms": 6.873205128205129,
+                    "prompt_per_second": 145.49252951819588,
+                    "predicted_n": 256,
+                    "predicted_ms": 8769.346,
+                    "predicted_per_token_ms": 34.38959215686274,
+                    "predicted_per_second": 29.078565265870456,
+                    "draft_n": 372,
+                    "draft_n_accepted": 129
+                },
+                "choices_sha256": "58d42cfc1a4c1f7cf687590760fd367c72ecd866109ad0be6c3252a20a8dd58a"
+            },
+            {
+                "prompt": "用中文解释一下为什么 GPU 上的矩阵乘法要做分块（tiling），并举一个具体的例子。",
+                "completion_tokens": 256,
+                "wall_seconds": 8.486090436112136,
+                "timings": {
+                    "cache_n": 0,
+                    "prompt_n": 46,
+                    "prompt_ms": 273.15,
+                    "prompt_per_token_ms": 5.938043478260869,
+                    "prompt_per_second": 168.40563792787847,
+                    "predicted_n": 256,
+                    "predicted_ms": 8195.035,
+                    "predicted_per_token_ms": 32.137392156862745,
+                    "predicted_per_second": 31.116401577296497,
+                    "draft_n": 349,
+                    "draft_n_accepted": 138
+                },
+                "choices_sha256": "1a2382b482501f0bb1035b8b78638048e2613b89e2e4fa456efde16968cd6fbb"
+            },
+            {
+                "prompt": "Write a bash script that finds the 10 largest files under a directory, skipping .git folders, and prints sizes in human-readable form.",
+                "completion_tokens": 256,
+                "wall_seconds": 7.110413064016029,
+                "timings": {
+                    "cache_n": 0,
+                    "prompt_n": 48,
+                    "prompt_ms": 277.461,
+                    "prompt_per_token_ms": 5.780437500000001,
+                    "prompt_per_second": 172.99728610507424,
+                    "predicted_n": 256,
+                    "predicted_ms": 6815.641,
+                    "predicted_per_token_ms": 26.728003921568625,
+                    "predicted_per_second": 37.41394243035982,
+                    "draft_n": 290,
+                    "draft_n_accepted": 158
+                },
+                "choices_sha256": "c58fa19d58e271ab9e1ff850b8fb8ed85d7cac2e22cc19765a7fe2205db2e03a"
+            }
+        ]
+    },
+    {
+        "name": "final-plain-r2",
+        "responses": [
+            {
+                "prompt": "Write a Python function that parses an ISO-8601 duration string like P3DT4H5M into total seconds, with unit tests.",
+                "completion_tokens": 256,
+                "wall_seconds": 5.428344206186011,
+                "timings": {
+                    "cache_n": 0,
+                    "prompt_n": 45,
+                    "prompt_ms": 313.547,
+                    "prompt_per_token_ms": 6.967711111111112,
+                    "prompt_per_second": 143.51915342835363,
+                    "predicted_n": 256,
+                    "predicted_ms": 5108.196,
+                    "predicted_per_token_ms": 20.03214117647059,
+                    "predicted_per_second": 49.91977598353704
+                },
+                "choices_sha256": "8a4e520c7caacb5d98fe6157ae3b0304ea233b6c361266506cd6646e3ca20fe4"
+            },
+            {
+                "prompt": "Explain how a B+ tree handles insertion when a leaf node overflows. Be concrete and step by step.",
+                "completion_tokens": 256,
+                "wall_seconds": 5.3744683710392565,
+                "timings": {
+                    "cache_n": 0,
+                    "prompt_n": 37,
+                    "prompt_ms": 254.302,
+                    "prompt_per_token_ms": 6.873027027027026,
+                    "prompt_per_second": 145.49629967518933,
+                    "predicted_n": 256,
+                    "predicted_ms": 5103.36,
+                    "predicted_per_token_ms": 20.013176470588235,
+                    "predicted_per_second": 49.96708051166291
+                },
+                "choices_sha256": "84bf2cda221b360ca6ad363c519c837721bccfa6117ed95289f222aae4a7ee5b"
+            },
+            {
+                "prompt": "A train leaves at 9:40 and travels 315 km at 84 km/h, then stops 12 minutes, then travels 140 km at 70 km/h. When does it arrive? Show your work.",
+                "completion_tokens": 256,
+                "wall_seconds": 5.388789885910228,
+                "timings": {
+                    "cache_n": 0,
+                    "prompt_n": 64,
+                    "prompt_ms": 266.431,
+                    "prompt_per_token_ms": 4.162984375,
+                    "prompt_per_second": 240.2122876091746,
+                    "predicted_n": 256,
+                    "predicted_ms": 5106.284,
+                    "predicted_per_token_ms": 20.024643137254902,
+                    "predicted_per_second": 49.9384679739709
+                },
+                "choices_sha256": "d69846a362ed6df7c3df25107a2c7197d7e6522e1bd34432dd6c6a19c2578439"
+            },
+            {
+                "prompt": "Write a short story (about 300 words) about a lighthouse keeper who finds a message in a bottle.",
+                "completion_tokens": 256,
+                "wall_seconds": 5.37159323412925,
+                "timings": {
+                    "cache_n": 0,
+                    "prompt_n": 39,
+                    "prompt_ms": 253.456,
+                    "prompt_per_token_ms": 6.4988717948717944,
+                    "prompt_per_second": 153.8728615617701,
+                    "predicted_n": 256,
+                    "predicted_ms": 5100.357,
+                    "predicted_per_token_ms": 20.0014,
+                    "predicted_per_second": 49.996500244982855
+                },
+                "choices_sha256": "c399b57c332289d3d6c571832450fed36458c65ebac62ad3d84046f56a2c2610"
+            },
+            {
+                "prompt": "用中文解释一下为什么 GPU 上的矩阵乘法要做分块（tiling），并举一个具体的例子。",
+                "completion_tokens": 256,
+                "wall_seconds": 5.383870085934177,
+                "timings": {
+                    "cache_n": 0,
+                    "prompt_n": 46,
+                    "prompt_ms": 259.236,
+                    "prompt_per_token_ms": 5.635565217391304,
+                    "prompt_per_second": 177.4444907343116,
+                    "predicted_n": 256,
+                    "predicted_ms": 5107.722,
+                    "predicted_per_token_ms": 20.030282352941175,
+                    "predicted_per_second": 49.92440857196222
+                },
+                "choices_sha256": "ba29e0715542e6170d90b5f952154a4f51094d002ec300235e4b30be6a2c8f1a"
+            },
+            {
+                "prompt": "Write a bash script that finds the 10 largest files under a directory, skipping .git folders, and prints sizes in human-readable form.",
+                "completion_tokens": 256,
+                "wall_seconds": 5.396316734841093,
+                "timings": {
+                    "cache_n": 0,
+                    "prompt_n": 48,
+                    "prompt_ms": 262.68,
+                    "prompt_per_token_ms": 5.4725,
+                    "prompt_per_second": 182.7318410232983,
+                    "predicted_n": 256,
+                    "predicted_ms": 5117.425,
+                    "predicted_per_token_ms": 20.068333333333335,
+                    "predicted_per_second": 49.82974835977078
+                },
+                "choices_sha256": "e50d03027745c36f64dbb42d651dd08ed9c083be1d3b044eb64b9cefc2b1524a"
+            }
+        ]
+    },
+    {
+        "name": "final-new-k3-r3",
+        "responses": [
+            {
+                "prompt": "Write a Python function that parses an ISO-8601 duration string like P3DT4H5M into total seconds, with unit tests.",
+                "completion_tokens": 256,
+                "wall_seconds": 4.243450938956812,
+                "timings": {
+                    "cache_n": 0,
+                    "prompt_n": 45,
+                    "prompt_ms": 249.522,
+                    "prompt_per_token_ms": 5.544933333333333,
+                    "prompt_per_second": 180.34481929449106,
+                    "predicted_n": 256,
+                    "predicted_ms": 3986.645,
+                    "predicted_per_token_ms": 15.633901960784314,
+                    "predicted_per_second": 63.96355833037554,
+                    "draft_n": 280,
+                    "draft_n_accepted": 161
+                },
+                "choices_sha256": "8a4e520c7caacb5d98fe6157ae3b0304ea233b6c361266506cd6646e3ca20fe4"
+            },
+            {
+                "prompt": "Explain how a B+ tree handles insertion when a leaf node overflows. Be concrete and step by step.",
+                "completion_tokens": 256,
+                "wall_seconds": 5.559194641886279,
+                "timings": {
+                    "cache_n": 0,
+                    "prompt_n": 37,
+                    "prompt_ms": 241.739,
+                    "prompt_per_token_ms": 6.5334864864864866,
+                    "prompt_per_second": 153.05763654189022,
+                    "predicted_n": 256,
+                    "predicted_ms": 5300.309,
+                    "predicted_per_token_ms": 20.78552549019608,
+                    "predicted_per_second": 48.11040261992272,
+                    "draft_n": 375,
+                    "draft_n_accepted": 129
+                },
+                "choices_sha256": "58c4c3857f3f3cc7e30e5479e8e0aa0a7f6628751e8f3b487487873791dc8844"
+            },
+            {
+                "prompt": "A train leaves at 9:40 and travels 315 km at 84 km/h, then stops 12 minutes, then travels 140 km at 70 km/h. When does it arrive? Show your work.",
+                "completion_tokens": 256,
+                "wall_seconds": 3.7781345930416137,
+                "timings": {
+                    "cache_n": 0,
+                    "prompt_n": 64,
+                    "prompt_ms": 261.402,
+                    "prompt_per_token_ms": 4.08440625,
+                    "prompt_per_second": 244.83362789879192,
+                    "predicted_n": 256,
+                    "predicted_ms": 3499.558,
+                    "predicted_per_token_ms": 13.723756862745098,
+                    "predicted_per_second": 72.86634483554779,
+                    "draft_n": 243,
+                    "draft_n_accepted": 173
+                },
+                "choices_sha256": "fdbec76a2193b3ddc954e9a443ff2fa433fe0e66d3a8490c401c069a48d42f73"
+            },
+            {
+                "prompt": "Write a short story (about 300 words) about a lighthouse keeper who finds a message in a bottle.",
+                "completion_tokens": 256,
+                "wall_seconds": 5.321581718046218,
+                "timings": {
+                    "cache_n": 0,
+                    "prompt_n": 39,
+                    "prompt_ms": 241.508,
+                    "prompt_per_token_ms": 6.192512820512821,
+                    "prompt_per_second": 161.48533381916954,
+                    "predicted_n": 256,
+                    "predicted_ms": 5062.335,
+                    "predicted_per_token_ms": 19.85229411764706,
+                    "predicted_per_second": 50.37201212483963,
+                    "draft_n": 356,
+                    "draft_n_accepted": 135
+                },
+                "choices_sha256": "a7c7c1a46614389a65403b12ce4421dc7de5493d2a2e04822d00965d144cbbc7"
+            },
+            {
+                "prompt": "用中文解释一下为什么 GPU 上的矩阵乘法要做分块（tiling），并举一个具体的例子。",
+                "completion_tokens": 256,
+                "wall_seconds": 5.244958932045847,
+                "timings": {
+                    "cache_n": 0,
+                    "prompt_n": 46,
+                    "prompt_ms": 246.565,
+                    "prompt_per_token_ms": 5.3601086956521735,
+                    "prompt_per_second": 186.56338085291912,
+                    "predicted_n": 256,
+                    "predicted_ms": 4981.427,
+                    "predicted_per_token_ms": 19.535007843137254,
+                    "predicted_per_second": 51.1901509346619,
+                    "draft_n": 354,
+                    "draft_n_accepted": 137
+                },
+                "choices_sha256": "d48b3c0e99c3d1766679ac356dcc41d57f836509a485ac909a3a941c7028e481"
+            },
+            {
+                "prompt": "Write a bash script that finds the 10 largest files under a directory, skipping .git folders, and prints sizes in human-readable form.",
+                "completion_tokens": 256,
+                "wall_seconds": 4.682668864028528,
+                "timings": {
+                    "cache_n": 0,
+                    "prompt_n": 48,
+                    "prompt_ms": 250.899,
+                    "prompt_per_token_ms": 5.2270625,
+                    "prompt_per_second": 191.31204189733717,
+                    "predicted_n": 256,
+                    "predicted_ms": 4414.302,
+                    "predicted_per_token_ms": 17.310988235294115,
+                    "predicted_per_second": 57.766777171113354,
+                    "draft_n": 310,
+                    "draft_n_accepted": 151
+                },
+                "choices_sha256": "38288034f27186768736c5bc7832d127fd341d6f382b95630b9029d98420aecb"
+            }
+        ]
+    },
+    {
+        "name": "final-plain-r3",
+        "responses": [
+            {
+                "prompt": "Write a Python function that parses an ISO-8601 duration string like P3DT4H5M into total seconds, with unit tests.",
+                "completion_tokens": 256,
+                "wall_seconds": 5.426779757952318,
+                "timings": {
+                    "cache_n": 0,
+                    "prompt_n": 45,
+                    "prompt_ms": 310.606,
+                    "prompt_per_token_ms": 6.902355555555555,
+                    "prompt_per_second": 144.8780770493809,
+                    "predicted_n": 256,
+                    "predicted_ms": 5109.351,
+                    "predicted_per_token_ms": 20.036670588235292,
+                    "predicted_per_second": 49.9084913132803
+                },
+                "choices_sha256": "8a4e520c7caacb5d98fe6157ae3b0304ea233b6c361266506cd6646e3ca20fe4"
+            },
+            {
+                "prompt": "Explain how a B+ tree handles insertion when a leaf node overflows. Be concrete and step by step.",
+                "completion_tokens": 256,
+                "wall_seconds": 5.3755732090212405,
+                "timings": {
+                    "cache_n": 0,
+                    "prompt_n": 37,
+                    "prompt_ms": 252.381,
+                    "prompt_per_token_ms": 6.821108108108108,
+                    "prompt_per_second": 146.60374592382152,
+                    "predicted_n": 256,
+                    "predicted_ms": 5106.943,
+                    "predicted_per_token_ms": 20.027227450980394,
+                    "predicted_per_second": 49.932023913327406
+                },
+                "choices_sha256": "84bf2cda221b360ca6ad363c519c837721bccfa6117ed95289f222aae4a7ee5b"
+            },
+            {
+                "prompt": "A train leaves at 9:40 and travels 315 km at 84 km/h, then stops 12 minutes, then travels 140 km at 70 km/h. When does it arrive? Show your work.",
+                "completion_tokens": 256,
+                "wall_seconds": 5.397133832797408,
+                "timings": {
+                    "cache_n": 0,
+                    "prompt_n": 64,
+                    "prompt_ms": 266.134,
+                    "prompt_per_token_ms": 4.15834375,
+                    "prompt_per_second": 240.48035951813748,
+                    "predicted_n": 256,
+                    "predicted_ms": 5115.249,
+                    "predicted_per_token_ms": 20.0598,
+                    "predicted_per_second": 49.85094567243941
+                },
+                "choices_sha256": "d69846a362ed6df7c3df25107a2c7197d7e6522e1bd34432dd6c6a19c2578439"
+            },
+            {
+                "prompt": "Write a short story (about 300 words) about a lighthouse keeper who finds a message in a bottle.",
+                "completion_tokens": 256,
+                "wall_seconds": 5.383328224066645,
+                "timings": {
+                    "cache_n": 0,
+                    "prompt_n": 39,
+                    "prompt_ms": 253.649,
+                    "prompt_per_token_ms": 6.503820512820512,
+                    "prompt_per_second": 153.75578062598314,
+                    "predicted_n": 256,
+                    "predicted_ms": 5112.686,
+                    "predicted_per_token_ms": 20.04974901960784,
+                    "predicted_per_second": 49.875936053964594
+                },
+                "choices_sha256": "c399b57c332289d3d6c571832450fed36458c65ebac62ad3d84046f56a2c2610"
+            },
+            {
+                "prompt": "用中文解释一下为什么 GPU 上的矩阵乘法要做分块（tiling），并举一个具体的例子。",
+                "completion_tokens": 256,
+                "wall_seconds": 5.3890420431271195,
+                "timings": {
+                    "cache_n": 0,
+                    "prompt_n": 46,
+                    "prompt_ms": 260.096,
+                    "prompt_per_token_ms": 5.654260869565218,
+                    "prompt_per_second": 176.85777559055117,
+                    "predicted_n": 256,
+                    "predicted_ms": 5111.769,
+                    "predicted_per_token_ms": 20.046152941176473,
+                    "predicted_per_second": 49.88488329578273
+                },
+                "choices_sha256": "ba29e0715542e6170d90b5f952154a4f51094d002ec300235e4b30be6a2c8f1a"
+            },
+            {
+                "prompt": "Write a bash script that finds the 10 largest files under a directory, skipping .git folders, and prints sizes in human-readable form.",
+                "completion_tokens": 256,
+                "wall_seconds": 5.391822535078973,
+                "timings": {
+                    "cache_n": 0,
+                    "prompt_n": 48,
+                    "prompt_ms": 264.0,
+                    "prompt_per_token_ms": 5.5,
+                    "prompt_per_second": 181.8181818181818,
+                    "predicted_n": 256,
+                    "predicted_ms": 5110.611,
+                    "predicted_per_token_ms": 20.04161176470588,
+                    "predicted_per_second": 49.89618658121309
+                },
+                "choices_sha256": "e50d03027745c36f64dbb42d651dd08ed9c083be1d3b044eb64b9cefc2b1524a"
+            }
+        ]
+    },
+    {
+        "name": "final-new-k2-r3",
+        "responses": [
+            {
+                "prompt": "Write a Python function that parses an ISO-8601 duration string like P3DT4H5M into total seconds, with unit tests.",
+                "completion_tokens": 256,
+                "wall_seconds": 4.2373621221631765,
+                "timings": {
+                    "cache_n": 0,
+                    "prompt_n": 45,
+                    "prompt_ms": 277.236,
+                    "prompt_per_token_ms": 6.1608,
+                    "prompt_per_second": 162.3165822620439,
+                    "predicted_n": 256,
+                    "predicted_ms": 3952.494,
+                    "predicted_per_token_ms": 15.499976470588235,
+                    "predicted_per_second": 64.5162269696045,
+                    "draft_n": 214,
+                    "draft_n_accepted": 147
+                },
+                "choices_sha256": "5161ac526888b401301f89d88bb53e3eb6cbf087d89f055ed8396a3c4e4f6340"
+            },
+            {
+                "prompt": "Explain how a B+ tree handles insertion when a leaf node overflows. Be concrete and step by step.",
+                "completion_tokens": 256,
+                "wall_seconds": 5.349467337829992,
+                "timings": {
+                    "cache_n": 0,
+                    "prompt_n": 37,
+                    "prompt_ms": 269.432,
+                    "prompt_per_token_ms": 7.281945945945947,
+                    "prompt_per_second": 137.32593010481307,
+                    "predicted_n": 256,
+                    "predicted_ms": 5062.609,
+                    "predicted_per_token_ms": 19.853368627450983,
+                    "predicted_per_second": 50.36928587611644,
+                    "draft_n": 276,
+                    "draft_n_accepted": 116
+                },
+                "choices_sha256": "2e78098d8a00d33a382dd9a99609013f7b7af06864a58f01798ef6cad7ba5496"
+            },
+            {
+                "prompt": "A train leaves at 9:40 and travels 315 km at 84 km/h, then stops 12 minutes, then travels 140 km at 70 km/h. When does it arrive? Show your work.",
+                "completion_tokens": 256,
+                "wall_seconds": 3.979911545990035,
+                "timings": {
+                    "cache_n": 0,
+                    "prompt_n": 64,
+                    "prompt_ms": 288.598,
+                    "prompt_per_token_ms": 4.50934375,
+                    "prompt_per_second": 221.76175857074546,
+                    "predicted_n": 256,
+                    "predicted_ms": 3674.017,
+                    "predicted_per_token_ms": 14.407909803921568,
+                    "predicted_per_second": 69.40632011229127,
+                    "draft_n": 198,
+                    "draft_n_accepted": 155
+                },
+                "choices_sha256": "d69846a362ed6df7c3df25107a2c7197d7e6522e1bd34432dd6c6a19c2578439"
+            },
+            {
+                "prompt": "Write a short story (about 300 words) about a lighthouse keeper who finds a message in a bottle.",
+                "completion_tokens": 256,
+                "wall_seconds": 4.93001671298407,
+                "timings": {
+                    "cache_n": 0,
+                    "prompt_n": 39,
+                    "prompt_ms": 268.493,
+                    "prompt_per_token_ms": 6.884435897435897,
+                    "prompt_per_second": 145.2551835615826,
+                    "predicted_n": 256,
+                    "predicted_ms": 4643.392,
+                    "predicted_per_token_ms": 18.209380392156863,
+                    "predicted_per_second": 54.916750513417774,
+                    "draft_n": 252,
+                    "draft_n_accepted": 128
+                },
+                "choices_sha256": "914fb6d55d604f12f686243d61fd2652c11f72d8e95b61305278e9b5f6495a48"
+            },
+            {
+                "prompt": "用中文解释一下为什么 GPU 上的矩阵乘法要做分块（tiling），并举一个具体的例子。",
+                "completion_tokens": 256,
+                "wall_seconds": 5.254669658141211,
+                "timings": {
+                    "cache_n": 0,
+                    "prompt_n": 46,
+                    "prompt_ms": 273.473,
+                    "prompt_per_token_ms": 5.945065217391305,
+                    "prompt_per_second": 168.2067333886709,
+                    "predicted_n": 256,
+                    "predicted_ms": 4963.988,
+                    "predicted_per_token_ms": 19.46661960784314,
+                    "predicted_per_second": 51.369987195778876,
+                    "draft_n": 269,
+                    "draft_n_accepted": 119
+                },
+                "choices_sha256": "cac464b9969f65e8e41ccc7ea41284af44c4ed44843ac8a58f888a7f80d36bdf"
+            },
+            {
+                "prompt": "Write a bash script that finds the 10 largest files under a directory, skipping .git folders, and prints sizes in human-readable form.",
+                "completion_tokens": 256,
+                "wall_seconds": 4.215127588948235,
+                "timings": {
+                    "cache_n": 0,
+                    "prompt_n": 48,
+                    "prompt_ms": 277.697,
+                    "prompt_per_token_ms": 5.785354166666667,
+                    "prompt_per_second": 172.85026485702042,
+                    "predicted_n": 256,
+                    "predicted_ms": 3920.34,
+                    "predicted_per_token_ms": 15.373882352941177,
+                    "predicted_per_second": 65.04537871715208,
+                    "draft_n": 212,
+                    "draft_n_accepted": 148
+                },
+                "choices_sha256": "e50d03027745c36f64dbb42d651dd08ed9c083be1d3b044eb64b9cefc2b1524a"
+            }
+        ]
+    },
+    {
+        "name": "final-old-k3-r3",
+        "responses": [
+            {
+                "prompt": "Write a Python function that parses an ISO-8601 duration string like P3DT4H5M into total seconds, with unit tests.",
+                "completion_tokens": 256,
+                "wall_seconds": 6.712543603032827,
+                "timings": {
+                    "cache_n": 0,
+                    "prompt_n": 45,
+                    "prompt_ms": 277.381,
+                    "prompt_per_token_ms": 6.164022222222221,
+                    "prompt_per_second": 162.2317318057113,
+                    "predicted_n": 256,
+                    "predicted_ms": 6429.451,
+                    "predicted_per_token_ms": 25.213533333333334,
+                    "predicted_per_second": 39.66124012765631,
+                    "draft_n": 272,
+                    "draft_n_accepted": 163
+                },
+                "choices_sha256": "242639d031e80882adaf0a46c2045f487f5a79363fd6e3b77664dd9f79c95605"
+            },
+            {
+                "prompt": "Explain how a B+ tree handles insertion when a leaf node overflows. Be concrete and step by step.",
+                "completion_tokens": 256,
+                "wall_seconds": 8.270764918997884,
+                "timings": {
+                    "cache_n": 0,
+                    "prompt_n": 37,
+                    "prompt_ms": 268.978,
+                    "prompt_per_token_ms": 7.269675675675676,
+                    "prompt_per_second": 137.55771847511693,
+                    "predicted_n": 256,
+                    "predicted_ms": 7984.702,
+                    "predicted_per_token_ms": 31.312556862745097,
+                    "predicted_per_second": 31.93606974937825,
+                    "draft_n": 339,
+                    "draft_n_accepted": 141
+                },
+                "choices_sha256": "a169467feb44fefeeea5c68183d14b4c623eaae5596b761853d3919bc44a9a69"
+            },
+            {
+                "prompt": "A train leaves at 9:40 and travels 315 km at 84 km/h, then stops 12 minutes, then travels 140 km at 70 km/h. When does it arrive? Show your work.",
+                "completion_tokens": 256,
+                "wall_seconds": 5.928705618018284,
+                "timings": {
+                    "cache_n": 0,
+                    "prompt_n": 64,
+                    "prompt_ms": 289.683,
+                    "prompt_per_token_ms": 4.526296875,
+                    "prompt_per_second": 220.93115578062918,
+                    "predicted_n": 256,
+                    "predicted_ms": 5622.186,
+                    "predicted_per_token_ms": 22.047788235294117,
+                    "predicted_per_second": 45.35602343999292,
+                    "draft_n": 237,
+                    "draft_n_accepted": 175
+                },
+                "choices_sha256": "818f238880e9462492930f5eb3fa45849476e67ec92f5edc6b80db2bd662f3ee"
+            },
+            {
+                "prompt": "Write a short story (about 300 words) about a lighthouse keeper who finds a message in a bottle.",
+                "completion_tokens": 256,
+                "wall_seconds": 9.05802680994384,
+                "timings": {
+                    "cache_n": 0,
+                    "prompt_n": 39,
+                    "prompt_ms": 268.337,
+                    "prompt_per_token_ms": 6.8804358974358975,
+                    "prompt_per_second": 145.33962889948089,
+                    "predicted_n": 256,
+                    "predicted_ms": 8771.708,
+                    "predicted_per_token_ms": 34.39885490196079,
+                    "predicted_per_second": 29.070735140750237,
+                    "draft_n": 372,
+                    "draft_n_accepted": 129
+                },
+                "choices_sha256": "58d42cfc1a4c1f7cf687590760fd367c72ecd866109ad0be6c3252a20a8dd58a"
+            },
+            {
+                "prompt": "用中文解释一下为什么 GPU 上的矩阵乘法要做分块（tiling），并举一个具体的例子。",
+                "completion_tokens": 256,
+                "wall_seconds": 8.484321937896311,
+                "timings": {
+                    "cache_n": 0,
+                    "prompt_n": 46,
+                    "prompt_ms": 272.969,
+                    "prompt_per_token_ms": 5.934108695652173,
+                    "prompt_per_second": 168.51730416274376,
+                    "predicted_n": 256,
+                    "predicted_ms": 8194.491,
+                    "predicted_per_token_ms": 32.13525882352941,
+                    "predicted_per_second": 31.118467272707967,
+                    "draft_n": 349,
+                    "draft_n_accepted": 138
+                },
+                "choices_sha256": "1a2382b482501f0bb1035b8b78638048e2613b89e2e4fa456efde16968cd6fbb"
+            },
+            {
+                "prompt": "Write a bash script that finds the 10 largest files under a directory, skipping .git folders, and prints sizes in human-readable form.",
+                "completion_tokens": 256,
+                "wall_seconds": 7.121276165125892,
+                "timings": {
+                    "cache_n": 0,
+                    "prompt_n": 48,
+                    "prompt_ms": 278.258,
+                    "prompt_per_token_ms": 5.797041666666666,
+                    "prompt_per_second": 172.50177892459516,
+                    "predicted_n": 256,
+                    "predicted_ms": 6826.028,
+                    "predicted_per_token_ms": 26.76873725490196,
+                    "predicted_per_second": 37.357010548447796,
+                    "draft_n": 290,
+                    "draft_n_accepted": 158
+                },
+                "choices_sha256": "c58fa19d58e271ab9e1ff850b8fb8ed85d7cac2e22cc19765a7fe2205db2e03a"
+            }
+        ]
+    },
+    {
+        "name": "final-old-k2-r3",
+        "responses": [
+            {
+                "prompt": "Write a Python function that parses an ISO-8601 duration string like P3DT4H5M into total seconds, with unit tests.",
+                "completion_tokens": 256,
+                "wall_seconds": 4.265354834031314,
+                "timings": {
+                    "cache_n": 0,
+                    "prompt_n": 45,
+                    "prompt_ms": 278.266,
+                    "prompt_per_token_ms": 6.18368888888889,
+                    "prompt_per_second": 161.71576836552074,
+                    "predicted_n": 256,
+                    "predicted_ms": 3979.201,
+                    "predicted_per_token_ms": 15.604709803921569,
+                    "predicted_per_second": 64.08321670606738,
+                    "draft_n": 214,
+                    "draft_n_accepted": 147
+                },
+                "choices_sha256": "5161ac526888b401301f89d88bb53e3eb6cbf087d89f055ed8396a3c4e4f6340"
+            },
+            {
+                "prompt": "Explain how a B+ tree handles insertion when a leaf node overflows. Be concrete and step by step.",
+                "completion_tokens": 256,
+                "wall_seconds": 5.382433187915012,
+                "timings": {
+                    "cache_n": 0,
+                    "prompt_n": 37,
+                    "prompt_ms": 268.835,
+                    "prompt_per_token_ms": 7.265810810810811,
+                    "prompt_per_second": 137.6308888351591,
+                    "predicted_n": 256,
+                    "predicted_ms": 5096.104,
+                    "predicted_per_token_ms": 19.984721568627453,
+                    "predicted_per_second": 50.03822527954688,
+                    "draft_n": 276,
+                    "draft_n_accepted": 116
+                },
+                "choices_sha256": "2e78098d8a00d33a382dd9a99609013f7b7af06864a58f01798ef6cad7ba5496"
+            },
+            {
+                "prompt": "A train leaves at 9:40 and travels 315 km at 84 km/h, then stops 12 minutes, then travels 140 km at 70 km/h. When does it arrive? Show your work.",
+                "completion_tokens": 256,
+                "wall_seconds": 4.001229301095009,
+                "timings": {
+                    "cache_n": 0,
+                    "prompt_n": 64,
+                    "prompt_ms": 289.829,
+                    "prompt_per_token_ms": 4.528578125,
+                    "prompt_per_second": 220.81986274665405,
+                    "predicted_n": 256,
+                    "predicted_ms": 3694.802,
+                    "predicted_per_token_ms": 14.489419607843137,
+                    "predicted_per_second": 69.01587689949285,
+                    "draft_n": 198,
+                    "draft_n_accepted": 155
+                },
+                "choices_sha256": "d69846a362ed6df7c3df25107a2c7197d7e6522e1bd34432dd6c6a19c2578439"
+            },
+            {
+                "prompt": "Write a short story (about 300 words) about a lighthouse keeper who finds a message in a bottle.",
+                "completion_tokens": 256,
+                "wall_seconds": 4.9555345750413835,
+                "timings": {
+                    "cache_n": 0,
+                    "prompt_n": 39,
+                    "prompt_ms": 268.041,
+                    "prompt_per_token_ms": 6.872846153846154,
+                    "prompt_per_second": 145.5001287116523,
+                    "predicted_n": 256,
+                    "predicted_ms": 4669.296,
+                    "predicted_per_token_ms": 18.310964705882355,
+                    "predicted_per_second": 54.61208713262127,
+                    "draft_n": 252,
+                    "draft_n_accepted": 128
+                },
+                "choices_sha256": "914fb6d55d604f12f686243d61fd2652c11f72d8e95b61305278e9b5f6495a48"
+            },
+            {
+                "prompt": "用中文解释一下为什么 GPU 上的矩阵乘法要做分块（tiling），并举一个具体的例子。",
+                "completion_tokens": 256,
+                "wall_seconds": 5.287384544033557,
+                "timings": {
+                    "cache_n": 0,
+                    "prompt_n": 46,
+                    "prompt_ms": 273.206,
+                    "prompt_per_token_ms": 5.939260869565218,
+                    "prompt_per_second": 168.37111922871387,
+                    "predicted_n": 256,
+                    "predicted_ms": 4996.75,
+                    "predicted_per_token_ms": 19.595098039215685,
+                    "predicted_per_second": 51.03317156151498,
+                    "draft_n": 269,
+                    "draft_n_accepted": 119
+                },
+                "choices_sha256": "cac464b9969f65e8e41ccc7ea41284af44c4ed44843ac8a58f888a7f80d36bdf"
+            },
+            {
+                "prompt": "Write a bash script that finds the 10 largest files under a directory, skipping .git folders, and prints sizes in human-readable form.",
+                "completion_tokens": 256,
+                "wall_seconds": 4.242774720070884,
+                "timings": {
+                    "cache_n": 0,
+                    "prompt_n": 48,
+                    "prompt_ms": 278.239,
+                    "prompt_per_token_ms": 5.796645833333333,
+                    "prompt_per_second": 172.5135584874874,
+                    "predicted_n": 256,
+                    "predicted_ms": 3947.383,
+                    "predicted_per_token_ms": 15.479933333333333,
+                    "predicted_per_second": 64.59976141154786,
+                    "draft_n": 212,
+                    "draft_n_accepted": 148
+                },
+                "choices_sha256": "e50d03027745c36f64dbb42d651dd08ed9c083be1d3b044eb64b9cefc2b1524a"
+            }
+        ]
+    },
+    {
+        "name": "packed-control-k3",
+        "responses": [
+            {
+                "prompt": "Write a Python function that parses an ISO-8601 duration string like P3DT4H5M into total seconds, with unit tests.",
+                "completion_tokens": 256,
+                "wall_seconds": 4.2902729420457035,
+                "timings": {
+                    "cache_n": 0,
+                    "prompt_n": 45,
+                    "prompt_ms": 250.696,
+                    "prompt_per_token_ms": 5.571022222222222,
+                    "prompt_per_second": 179.50027124485433,
+                    "predicted_n": 256,
+                    "predicted_ms": 4033.519,
+                    "predicted_per_token_ms": 15.81772156862745,
+                    "predicted_per_second": 63.22023027535014,
+                    "draft_n": 280,
+                    "draft_n_accepted": 161
+                },
+                "choices_sha256": "8a4e520c7caacb5d98fe6157ae3b0304ea233b6c361266506cd6646e3ca20fe4"
+            },
+            {
+                "prompt": "Explain how a B+ tree handles insertion when a leaf node overflows. Be concrete and step by step.",
+                "completion_tokens": 256,
+                "wall_seconds": 5.619495423045009,
+                "timings": {
+                    "cache_n": 0,
+                    "prompt_n": 37,
+                    "prompt_ms": 241.461,
+                    "prompt_per_token_ms": 6.525972972972974,
+                    "prompt_per_second": 153.23385557087894,
+                    "predicted_n": 256,
+                    "predicted_ms": 5360.334,
+                    "predicted_per_token_ms": 21.020917647058823,
+                    "predicted_per_second": 47.57166251207481,
+                    "draft_n": 375,
+                    "draft_n_accepted": 129
+                },
+                "choices_sha256": "58c4c3857f3f3cc7e30e5479e8e0aa0a7f6628751e8f3b487487873791dc8844"
+            },
+            {
+                "prompt": "A train leaves at 9:40 and travels 315 km at 84 km/h, then stops 12 minutes, then travels 140 km at 70 km/h. When does it arrive? Show your work.",
+                "completion_tokens": 256,
+                "wall_seconds": 3.8146501909941435,
+                "timings": {
+                    "cache_n": 0,
+                    "prompt_n": 64,
+                    "prompt_ms": 261.201,
+                    "prompt_per_token_ms": 4.081265625,
+                    "prompt_per_second": 245.0220328406093,
+                    "predicted_n": 256,
+                    "predicted_ms": 3536.482,
+                    "predicted_per_token_ms": 13.868556862745098,
+                    "predicted_per_second": 72.10555574720867,
+                    "draft_n": 243,
+                    "draft_n_accepted": 173
+                },
+                "choices_sha256": "fdbec76a2193b3ddc954e9a443ff2fa433fe0e66d3a8490c401c069a48d42f73"
+            },
+            {
+                "prompt": "Write a short story (about 300 words) about a lighthouse keeper who finds a message in a bottle.",
+                "completion_tokens": 256,
+                "wall_seconds": 5.3794238090049475,
+                "timings": {
+                    "cache_n": 0,
+                    "prompt_n": 39,
+                    "prompt_ms": 241.316,
+                    "prompt_per_token_ms": 6.187589743589744,
+                    "prompt_per_second": 161.61381756700757,
+                    "predicted_n": 256,
+                    "predicted_ms": 5120.124,
+                    "predicted_per_token_ms": 20.078917647058823,
+                    "predicted_per_second": 49.80348132193674,
+                    "draft_n": 356,
+                    "draft_n_accepted": 135
+                },
+                "choices_sha256": "a7c7c1a46614389a65403b12ce4421dc7de5493d2a2e04822d00965d144cbbc7"
+            },
+            {
+                "prompt": "用中文解释一下为什么 GPU 上的矩阵乘法要做分块（tiling），并举一个具体的例子。",
+                "completion_tokens": 256,
+                "wall_seconds": 5.300722506130114,
+                "timings": {
+                    "cache_n": 0,
+                    "prompt_n": 46,
+                    "prompt_ms": 245.705,
+                    "prompt_per_token_ms": 5.341413043478261,
+                    "prompt_per_second": 187.21637736309802,
+                    "predicted_n": 256,
+                    "predicted_ms": 5037.863,
+                    "predicted_per_token_ms": 19.75632549019608,
+                    "predicted_per_second": 50.616699977748496,
+                    "draft_n": 354,
+                    "draft_n_accepted": 137
+                },
+                "choices_sha256": "d48b3c0e99c3d1766679ac356dcc41d57f836509a485ac909a3a941c7028e481"
+            },
+            {
+                "prompt": "Write a bash script that finds the 10 largest files under a directory, skipping .git folders, and prints sizes in human-readable form.",
+                "completion_tokens": 256,
+                "wall_seconds": 4.737677132943645,
+                "timings": {
+                    "cache_n": 0,
+                    "prompt_n": 48,
+                    "prompt_ms": 251.546,
+                    "prompt_per_token_ms": 5.240541666666666,
+                    "prompt_per_second": 190.81996930978826,
+                    "predicted_n": 256,
+                    "predicted_ms": 4469.019,
+                    "predicted_per_token_ms": 17.525564705882353,
+                    "predicted_per_second": 57.05950232030787,
+                    "draft_n": 310,
+                    "draft_n_accepted": 151
+                },
+                "choices_sha256": "38288034f27186768736c5bc7832d127fd341d6f382b95630b9029d98420aecb"
+            }
+        ]
+    },
+    {
+        "name": "packed-new-k3",
+        "responses": [
+            {
+                "prompt": "Write a Python function that parses an ISO-8601 duration string like P3DT4H5M into total seconds, with unit tests.",
+                "completion_tokens": 256,
+                "wall_seconds": 4.2330916409846395,
+                "timings": {
+                    "cache_n": 0,
+                    "prompt_n": 45,
+                    "prompt_ms": 248.642,
+                    "prompt_per_token_ms": 5.525377777777778,
+                    "prompt_per_second": 180.98310020028796,
+                    "predicted_n": 256,
+                    "predicted_ms": 3977.66,
+                    "predicted_per_token_ms": 15.598666666666666,
+                    "predicted_per_second": 64.10804342251474,
+                    "draft_n": 280,
+                    "draft_n_accepted": 161
+                },
+                "choices_sha256": "8a4e520c7caacb5d98fe6157ae3b0304ea233b6c361266506cd6646e3ca20fe4"
+            },
+            {
+                "prompt": "Explain how a B+ tree handles insertion when a leaf node overflows. Be concrete and step by step.",
+                "completion_tokens": 256,
+                "wall_seconds": 5.5508411270566285,
+                "timings": {
+                    "cache_n": 0,
+                    "prompt_n": 37,
+                    "prompt_ms": 240.785,
+                    "prompt_per_token_ms": 6.507702702702702,
+                    "prompt_per_second": 153.66405714641695,
+                    "predicted_n": 256,
+                    "predicted_ms": 5293.272,
+                    "predicted_per_token_ms": 20.757929411764707,
+                    "predicted_per_second": 48.1743617180451,
+                    "draft_n": 375,
+                    "draft_n_accepted": 129
+                },
+                "choices_sha256": "58c4c3857f3f3cc7e30e5479e8e0aa0a7f6628751e8f3b487487873791dc8844"
+            },
+            {
+                "prompt": "A train leaves at 9:40 and travels 315 km at 84 km/h, then stops 12 minutes, then travels 140 km at 70 km/h. When does it arrive? Show your work.",
+                "completion_tokens": 256,
+                "wall_seconds": 3.7657189718447626,
+                "timings": {
+                    "cache_n": 0,
+                    "prompt_n": 64,
+                    "prompt_ms": 261.262,
+                    "prompt_per_token_ms": 4.08221875,
+                    "prompt_per_second": 244.96482458222016,
+                    "predicted_n": 256,
+                    "predicted_ms": 3487.757,
+                    "predicted_per_token_ms": 13.677478431372549,
+                    "predicted_per_second": 73.11289175249308,
+                    "draft_n": 243,
+                    "draft_n_accepted": 173
+                },
+                "choices_sha256": "fdbec76a2193b3ddc954e9a443ff2fa433fe0e66d3a8490c401c069a48d42f73"
+            },
+            {
+                "prompt": "Write a short story (about 300 words) about a lighthouse keeper who finds a message in a bottle.",
+                "completion_tokens": 256,
+                "wall_seconds": 5.30861533083953,
+                "timings": {
+                    "cache_n": 0,
+                    "prompt_n": 39,
+                    "prompt_ms": 240.699,
+                    "prompt_per_token_ms": 6.171769230769231,
+                    "prompt_per_second": 162.02809317861727,
+                    "predicted_n": 256,
+                    "predicted_ms": 5050.555,
+                    "predicted_per_token_ms": 19.806098039215687,
+                    "predicted_per_second": 50.48950065883848,
+                    "draft_n": 356,
+                    "draft_n_accepted": 135
+                },
+                "choices_sha256": "a7c7c1a46614389a65403b12ce4421dc7de5493d2a2e04822d00965d144cbbc7"
+            },
+            {
+                "prompt": "用中文解释一下为什么 GPU 上的矩阵乘法要做分块（tiling），并举一个具体的例子。",
+                "completion_tokens": 256,
+                "wall_seconds": 5.236842145910487,
+                "timings": {
+                    "cache_n": 0,
+                    "prompt_n": 46,
+                    "prompt_ms": 245.394,
+                    "prompt_per_token_ms": 5.334652173913043,
+                    "prompt_per_second": 187.45364597341418,
+                    "predicted_n": 256,
+                    "predicted_ms": 4974.295,
+                    "predicted_per_token_ms": 19.507039215686273,
+                    "predicted_per_second": 51.26354588941749,
+                    "draft_n": 354,
+                    "draft_n_accepted": 137
+                },
+                "choices_sha256": "d48b3c0e99c3d1766679ac356dcc41d57f836509a485ac909a3a941c7028e481"
+            },
+            {
+                "prompt": "Write a bash script that finds the 10 largest files under a directory, skipping .git folders, and prints sizes in human-readable form.",
+                "completion_tokens": 256,
+                "wall_seconds": 4.6724026629235595,
+                "timings": {
+                    "cache_n": 0,
+                    "prompt_n": 48,
+                    "prompt_ms": 250.461,
+                    "prompt_per_token_ms": 5.217937500000001,
+                    "prompt_per_second": 191.6466036628457,
+                    "predicted_n": 256,
+                    "predicted_ms": 4405.043,
+                    "predicted_per_token_ms": 17.274678431372546,
+                    "predicted_per_second": 57.88819768615198,
+                    "draft_n": 310,
+                    "draft_n_accepted": 151
+                },
+                "choices_sha256": "38288034f27186768736c5bc7832d127fd341d6f382b95630b9029d98420aecb"
+            }
+        ]
+    },
+    {
+        "name": "sample-control",
+        "responses": [
+            {
+                "prompt": "Write a Python function that parses an ISO-8601 duration string like P3DT4H5M into total seconds, with unit tests.",
+                "completion_tokens": 128,
+                "wall_seconds": 2.582243887009099,
+                "timings": {
+                    "cache_n": 0,
+                    "prompt_n": 45,
+                    "prompt_ms": 250.657,
+                    "prompt_per_token_ms": 5.570155555555556,
+                    "prompt_per_second": 179.52819989068726,
+                    "predicted_n": 128,
+                    "predicted_ms": 2325.481,
+                    "predicted_per_token_ms": 18.310874015748034,
+                    "predicted_per_second": 54.61235761547825,
+                    "draft_n": 150,
+                    "draft_n_accepted": 75
+                },
+                "choices_sha256": "69bd1f567c38d8c85df38f5d20e99c9d746efac2c69b609dc2c0863050630231"
+            },
+            {
+                "prompt": "Explain how a B+ tree handles insertion when a leaf node overflows. Be concrete and step by step.",
+                "completion_tokens": 128,
+                "wall_seconds": 3.332186989951879,
+                "timings": {
+                    "cache_n": 0,
+                    "prompt_n": 37,
+                    "prompt_ms": 242.68,
+                    "prompt_per_token_ms": 6.558918918918919,
+                    "prompt_per_second": 152.4641503214109,
+                    "predicted_n": 128,
+                    "predicted_ms": 3078.118,
+                    "predicted_per_token_ms": 24.237149606299212,
+                    "predicted_per_second": 41.25897707625244,
+                    "draft_n": 206,
+                    "draft_n_accepted": 57
+                },
+                "choices_sha256": "a50982b1142d66bf78c0f582fef0eeffeae183b70ed92d3bbd044ee0c18b5b52"
+            }
+        ]
+    },
+    {
+        "name": "sample-packed",
+        "responses": [
+            {
+                "prompt": "Write a Python function that parses an ISO-8601 duration string like P3DT4H5M into total seconds, with unit tests.",
+                "completion_tokens": 128,
+                "wall_seconds": 2.556899877032265,
+                "timings": {
+                    "cache_n": 0,
+                    "prompt_n": 45,
+                    "prompt_ms": 249.931,
+                    "prompt_per_token_ms": 5.554022222222223,
+                    "prompt_per_second": 180.04969371546548,
+                    "predicted_n": 128,
+                    "predicted_ms": 2299.839,
+                    "predicted_per_token_ms": 18.108968503937007,
+                    "predicted_per_second": 55.22125679232329,
+                    "draft_n": 150,
+                    "draft_n_accepted": 75
+                },
+                "choices_sha256": "69bd1f567c38d8c85df38f5d20e99c9d746efac2c69b609dc2c0863050630231"
+            },
+            {
+                "prompt": "Explain how a B+ tree handles insertion when a leaf node overflows. Be concrete and step by step.",
+                "completion_tokens": 128,
+                "wall_seconds": 3.2983416880015284,
+                "timings": {
+                    "cache_n": 0,
+                    "prompt_n": 37,
+                    "prompt_ms": 242.32,
+                    "prompt_per_token_ms": 6.549189189189189,
+                    "prompt_per_second": 152.69065698250247,
+                    "predicted_n": 128,
+                    "predicted_ms": 3044.717,
+                    "predicted_per_token_ms": 23.974149606299214,
+                    "predicted_per_second": 41.711594213846475,
+                    "draft_n": 206,
+                    "draft_n_accepted": 57
+                },
+                "choices_sha256": "a50982b1142d66bf78c0f582fef0eeffeae183b70ed92d3bbd044ee0c18b5b52"
+            }
+        ]
+    },
+    {
+        "name": "probabilistic-control",
+        "responses": [
+            {
+                "prompt": "Write a Python function that parses an ISO-8601 duration string like P3DT4H5M into total seconds, with unit tests.",
+                "completion_tokens": 128,
+                "wall_seconds": 3.4183357988949865,
+                "timings": {
+                    "cache_n": 0,
+                    "prompt_n": 45,
+                    "prompt_ms": 249.857,
+                    "prompt_per_token_ms": 5.552377777777778,
+                    "prompt_per_second": 180.10301892682614,
+                    "predicted_n": 128,
+                    "predicted_ms": 3159.346,
+                    "predicted_per_token_ms": 24.876740157480317,
+                    "predicted_per_second": 40.19819291714171,
+                    "draft_n": 134,
+                    "draft_n_accepted": 82
+                },
+                "choices_sha256": "60fdd172d49ae186d991631ccbaba92eeb92d42a66ed233b6e880c3cf7630c62"
+            },
+            {
+                "prompt": "Explain how a B+ tree handles insertion when a leaf node overflows. Be concrete and step by step.",
+                "completion_tokens": 128,
+                "wall_seconds": 4.853749583940953,
+                "timings": {
+                    "cache_n": 0,
+                    "prompt_n": 37,
+                    "prompt_ms": 241.09,
+                    "prompt_per_token_ms": 6.515945945945946,
+                    "prompt_per_second": 153.46965863370525,
+                    "predicted_n": 128,
+                    "predicted_ms": 4601.241,
+                    "predicted_per_token_ms": 36.23024409448819,
+                    "predicted_per_second": 27.601249315130417,
+                    "draft_n": 211,
+                    "draft_n_accepted": 55
+                },
+                "choices_sha256": "6c22489ccb8fc96f3ab3025d9d7e166a7165f2f5e1f04c3fbd1fdfa639881c38"
+            }
+        ]
+    },
+    {
+        "name": "probabilistic-packed",
+        "responses": [
+            {
+                "prompt": "Write a Python function that parses an ISO-8601 duration string like P3DT4H5M into total seconds, with unit tests.",
+                "completion_tokens": 128,
+                "wall_seconds": 3.4065804430283606,
+                "timings": {
+                    "cache_n": 0,
+                    "prompt_n": 45,
+                    "prompt_ms": 251.047,
+                    "prompt_per_token_ms": 5.578822222222223,
+                    "prompt_per_second": 179.24930391520314,
+                    "predicted_n": 128,
+                    "predicted_ms": 3146.461,
+                    "predicted_per_token_ms": 24.77528346456693,
+                    "predicted_per_second": 40.36280761147207,
+                    "draft_n": 134,
+                    "draft_n_accepted": 82
+                },
+                "choices_sha256": "60fdd172d49ae186d991631ccbaba92eeb92d42a66ed233b6e880c3cf7630c62"
+            },
+            {
+                "prompt": "Explain how a B+ tree handles insertion when a leaf node overflows. Be concrete and step by step.",
+                "completion_tokens": 128,
+                "wall_seconds": 4.8277172420639545,
+                "timings": {
+                    "cache_n": 0,
+                    "prompt_n": 37,
+                    "prompt_ms": 242.269,
+                    "prompt_per_token_ms": 6.547810810810811,
+                    "prompt_per_second": 152.72279986296223,
+                    "predicted_n": 128,
+                    "predicted_ms": 4574.033,
+                    "predicted_per_token_ms": 36.01600787401575,
+                    "predicted_per_second": 27.765431513065163,
+                    "draft_n": 211,
+                    "draft_n_accepted": 55
+                },
+                "choices_sha256": "6c22489ccb8fc96f3ab3025d9d7e166a7165f2f5e1f04c3fbd1fdfa639881c38"
+            }
+        ]
+    },
+    {
+        "name": "cpu-sampler-control",
+        "responses": [
+            {
+                "prompt": "Write a Python function that parses an ISO-8601 duration string like P3DT4H5M into total seconds, with unit tests.",
+                "completion_tokens": 128,
+                "wall_seconds": 2.581595196155831,
+                "timings": {
+                    "cache_n": 0,
+                    "prompt_n": 45,
+                    "prompt_ms": 251.04,
+                    "prompt_per_token_ms": 5.578666666666667,
+                    "prompt_per_second": 179.2543021032505,
+                    "predicted_n": 128,
+                    "predicted_ms": 2323.328,
+                    "predicted_per_token_ms": 18.29392125984252,
+                    "predicted_per_second": 54.662966227756044,
+                    "draft_n": 150,
+                    "draft_n_accepted": 75
+                },
+                "choices_sha256": "69bd1f567c38d8c85df38f5d20e99c9d746efac2c69b609dc2c0863050630231"
+            },
+            {
+                "prompt": "Explain how a B+ tree handles insertion when a leaf node overflows. Be concrete and step by step.",
+                "completion_tokens": 128,
+                "wall_seconds": 3.330653921002522,
+                "timings": {
+                    "cache_n": 0,
+                    "prompt_n": 37,
+                    "prompt_ms": 243.739,
+                    "prompt_per_token_ms": 6.587540540540541,
+                    "prompt_per_second": 151.8017223341361,
+                    "predicted_n": 128,
+                    "predicted_ms": 3075.245,
+                    "predicted_per_token_ms": 24.214527559055117,
+                    "predicted_per_second": 41.29752263640783,
+                    "draft_n": 206,
+                    "draft_n_accepted": 57
+                },
+                "choices_sha256": "a50982b1142d66bf78c0f582fef0eeffeae183b70ed92d3bbd044ee0c18b5b52"
+            }
+        ]
+    },
+    {
+        "name": "cpu-sampler-packed",
+        "responses": [
+            {
+                "prompt": "Write a Python function that parses an ISO-8601 duration string like P3DT4H5M into total seconds, with unit tests.",
+                "completion_tokens": 128,
+                "wall_seconds": 2.55619074893184,
+                "timings": {
+                    "cache_n": 0,
+                    "prompt_n": 45,
+                    "prompt_ms": 250.287,
+                    "prompt_per_token_ms": 5.561933333333333,
+                    "prompt_per_second": 179.7935969507006,
+                    "predicted_n": 128,
+                    "predicted_ms": 2298.025,
+                    "predicted_per_token_ms": 18.09468503937008,
+                    "predicted_per_second": 55.264846988174625,
+                    "draft_n": 150,
+                    "draft_n_accepted": 75
+                },
+                "choices_sha256": "69bd1f567c38d8c85df38f5d20e99c9d746efac2c69b609dc2c0863050630231"
+            },
+            {
+                "prompt": "Explain how a B+ tree handles insertion when a leaf node overflows. Be concrete and step by step.",
+                "completion_tokens": 128,
+                "wall_seconds": 3.296419127145782,
+                "timings": {
+                    "cache_n": 0,
+                    "prompt_n": 37,
+                    "prompt_ms": 243.279,
+                    "prompt_per_token_ms": 6.575108108108108,
+                    "prompt_per_second": 152.08875406426367,
+                    "predicted_n": 128,
+                    "predicted_ms": 3041.787,
+                    "predicted_per_token_ms": 23.951078740157477,
+                    "predicted_per_second": 41.75177288876572,
+                    "draft_n": 206,
+                    "draft_n_accepted": 57
+                },
+                "choices_sha256": "a50982b1142d66bf78c0f582fef0eeffeae183b70ed92d3bbd044ee0c18b5b52"
+            }
+        ]
+    }
+]

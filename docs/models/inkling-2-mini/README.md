@@ -1,5 +1,7 @@
 # Inkling-2-Mini
 
+另一个量化配方的结果见本文末尾的 [GSQ-RCO IQ3_S / b12720](#gsq-rco-iq3_s-b12720)：主模型 tg128 为 50.81 token/s，BF16 DSpark K=2 为 58.53 token/s。它使用不同的模型文件、架构布局和源码基线，不能直接套用下文 UD-Q8_K_XL 的数字或补丁顺序。
+
 第二个模型。基线 decode 33.3 token/s；第一阶段（小算子融合，logits 与基线逐位相同）后 44.8 token/s；第二阶段（GEMV）后 50.7 token/s；第三阶段（剩余小算子、注意力偏置、decode 注意力、MoE 路由）后 83.6 token/s；第四阶段（NVFP4 GEMV 重写，逐位相同）后 88.6 token/s；第五阶段（再减一轮 launch、主机侧开销，逐位相同）后 **109.8** token/s，平均 KLD 0.00099。prefill（pp2048）从 519 提到 **6280** token/s。长 prompt（128K）从 1515 提到 **4013** token/s。128K 上下文时的 decode 从 52 提到 **71** token/s。
 
 - **权重**：Unsloth 的 `Inkling-2-Mini-UD-Q8_K_XL.gguf`（ModelScope `unsloth/Inkling-2-Mini-GGUF` 根目录，Unsloth 循环层布局，22,867,451,616 字节，SHA-256 以 dfb04bf3 开头）。专家权重 NVFP4 共 11.47 GB，其余（注意力、最后 4 层的专家、词嵌入、LM head）为 BF16 共 11.35 GB。
@@ -466,3 +468,92 @@ graph 每当 n_kv 的 256 对齐增长时要重新捕获一次，约 14 ms（平
 3. SITU + q8 量化仍是独立的一次 launch（44 次/token），结构上并不进 GEMV。
 4. DSpark 的多 token 验证 graph 没有融合，也没有专家去重。
 5. 是否把 inkling2 架构移植进本仓库的源码树：目前优化都在 Unsloth 合并版上，以补丁形式保存在 [patches/](patches/)。
+
+<a id="gsq-rco-iq3_s-b12720"></a>
+
+## GSQ-RCO IQ3_S / b12720
+
+2026-11-29，单张 MI210 64 GiB，ROCm 7.2.1。模型来自 [ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF](https://huggingface.co/ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF)，固定 revision `f0da1097633dd7c2f5733e4077cff861be122245`。
+
+| 文件 | 字节 | SHA-256 |
+| --- | ---: | --- |
+| `Inkling-2-Mini-GSQ-RCO-IQ3_S.gguf` | 11425259648 | `8a3515374c3cd9b65a1677b17e805bb1e32df8e98756e5f0d2fe1837d62aa4cb` |
+| `dspark-Inkling-2-Mini-BF16.gguf` | 749372160 | `04bc541efc0d0f2088838d827f38df2c22fcfea74aa860eb0d8d4153993f18ae` |
+
+主模型是混合量化配方，文件名 IQ3_S 不代表所有矩阵都使用 IQ3_S。循环控制矩阵仍为 F32；草稿模型使用 BF16。这里没有重新量化权重。上文 Unsloth 的 647 MB drafter 是另一个文件。
+
+源码基线为官方 llama.cpp `b12720`，提交 `33aeb17f85869279e3821f746bc645357139bc2c`。本仓库根目录的源码树不是这个版本；以下两个补丁应依次应用到干净的 b12720，不能接在上文的 Unsloth 0001-0009 补丁后面：
+
+1. [0001-hip-iq3s-migration.patch](patches/gsq-rco-b12720/0001-hip-iq3s-migration.patch)：迁移已有 Inkling 注意力、短卷积、归一化、路由和小算子融合，适配循环层布局及 L2 clip。运行时接入受 HIP/CDNA2 和形状条件限制。
+2. [0002-dspark-verification-and-packed-draws.patch](patches/gsq-rco-b12720/0002-dspark-verification-and-packed-draws.patch)：窄 F32 矩阵的多 token 验证分发，以及 DSpark Markov 草稿结果复用。
+
+主模型迁移结果（llama-bench，每个进程 3 次计时；decode 每臂 3 个进程，prefill 每臂每种长度 4 个进程，交替运行）：
+
+| 测试 | 原版 b12720 | 迁移后 |
+| --- | ---: | ---: |
+| tg128，短上下文 | 35.30 | 50.81 |
+| tg128，8K 上下文 | 33.82 | 48.39 |
+| pp2048 | 1206.88 | 1431.88 |
+| pp8192 | 1024.48 | 1181.32 |
+
+DSpark 对照使用同一个已迁移的主模型，6 个固定提示词各生成 256 token，温度 0、seed 1、reasoning effort high、关闭 prompt cache。每个配置 3 个独立 server 进程，交替顺序为 `plain/old-k3/new-k3/old-k2/new-k2`、逆序、`new-k3/plain/new-k2/old-k3/old-k2`。配置为 `-c 16384 -np 1 -t 8 -b 2048 -ub 512 -fa on -ctk f16 -ctv f16`，主模型和草稿全部放到 GPU。
+
+| 配置 | Decode token/s | 三轮范围 | 草稿接受率 |
+| --- | ---: | --- | ---: |
+| 关闭 DSpark | 49.95 | 49.89-50.03 | - |
+| 旧版 K=3 | 34.92 | 34.91-34.93 | 48.63% |
+| 旧版仅改 K=2 | 58.12 | 57.99-58.18 | 57.21% |
+| 修改代码，K=3 | 56.15 | 56.10-56.19 | 46.19% |
+| 复用草稿结果，K=2，保留旧主模型计算路径 | **58.53** | 58.36-58.70 | 57.21% |
+
+这里报告按 decode 耗时加权的 server 原生 `timings.predicted_per_second`，不包含预填充、加载及热身。该版本在 256-token 响应中以 255 个 token 计算原生 decode 速度；原始计时和完整 completion 数均保存在证据中。这是短提示词、单并发的结果，不代表长上下文或多请求吞吐。
+
+慢的主因是验证路径：K=3 使主模型一次计算 4 个 token，F32 窄矩阵从 MMVF 切到了并行度很低的 MMF。`[K=4608,M=64]` 的一次调用只有一个线程块；另外两个相关形状为 `[64,2304]` 和 `[2304,128]`。在连续、对齐、单矩阵且 batch 为 4-8 的条件下改用现有 MMVF。单个代码提示词加热身的同步分段诊断中，4-token 主模型调用平均从 66.12 ms 降到 38.65 ms。rocprof 用于定位内核，带 profiling 的整体吞吐不用于速度结论。
+
+草稿 Markov 图已经生成 token 和概率分布，旧路径仍执行额外的后端 top-k 并准备 logits 输出。新路径复用 packed draws，仅在概率草稿模式构造验证所需的 q 分布；无 Markov 上下文或启用置信度阈值时保留旧路径。相同诊断样本中的草稿调用从 3.55 ms 降到 3.06 ms。K=3 整体代码收益为 60.8%；K=2 已避开验证拐点，草稿复用的额外整体收益约 0.7%，幅度较小。
+
+正确性与适用范围：
+
+- 18 个 F32 算子用例以 CPU float64 为参照，覆盖三个矩阵形状和 N=1/2/3/4/8/9。新分发的归一化 RMSE 最大约 `1.36e-7`；N<=3 和 N=9 的输出字节不变。
+- K=3 验证分发改变浮点求和顺序。8 段、每段 512 token、ubatch 4 的固定文本检查：平均 KLD `0.000376`，top-1 相同率 `99.608%`，PPL 比值 `0.999570`。只关闭原版算子融合的对照 KLD 为 `0.001425`。这不是逐位等价或完整质量评测。
+- 推荐 K=2 配置关闭新增 F32 分发，保留原有主模型路径。与旧 K=2 比较，18 组生成输出（含 reasoning）和草稿接受计数全部一致；贪心、随机 target 采样、概率草稿、CPU 草稿采样的额外单槽对照也一致。
+- 两槽并发 smoke 均运行成功，但跨运行输出不同，没有建立并发输出等价性。开启与关闭 DSpark 的输出也不承诺逐字节相同，不应把已有 Qwen 的投机解码等价结论套用到这里。
+- 分段同步诊断已从最终构建中移除。当前提交发布的是经过测试的补丁与记录，没有把 b12720 代码移植进本仓库的旧源码树。
+
+复现构建：先检出上述 b12720 提交，再应用两个补丁（`PATCH_DIR` 指向本仓库中的 `docs/models/inkling-2-mini/patches/gsq-rco-b12720`）：
+
+```bash
+git apply "$PATCH_DIR/0001-hip-iq3s-migration.patch"
+git apply "$PATCH_DIR/0002-dspark-verification-and-packed-draws.patch"
+cmake -S . -B build -DCMAKE_BUILD_TYPE=Release \
+  -DGGML_HIP=ON -DCMAKE_HIP_COMPILER=/opt/rocm/llvm/bin/clang++ \
+  -DCMAKE_HIP_ARCHITECTURES=gfx90a -DGGML_HIP_GRAPHS=ON \
+  -DGGML_HIP_NO_VMM=ON -DGGML_HIP_MMQ_MFMA=ON -DGGML_BACKEND_DL=OFF \
+  -DLLAMA_BUILD_TESTS=OFF -DLLAMA_BUILD_EXAMPLES=OFF \
+  -DLLAMA_BUILD_TOOLS=ON -DLLAMA_BUILD_SERVER=ON -DLLAMA_OPENSSL=OFF \
+  -DLLAMA_BUILD_APP=OFF -DLLAMA_BUILD_UI=OFF -DLLAMA_USE_PREBUILT_UI=OFF
+cmake --build build -j 8 --target llama-server llama-bench llama-perplexity
+```
+
+单卡 K=2 推荐启动方式（`INKLING_MODEL`、`DSPARK_MODEL` 分别指向上表两个 GGUF 文件）：
+
+```bash
+GGML_CUDA_INK_CTRL_MMVF=0 LLAMA_DSPARK_PACKED_DRAWS=1 \
+  ./build/bin/llama-server -m "$INKLING_MODEL" -md "$DSPARK_MODEL" \
+  -ngl 99 -ngld 99 --spec-type draft-dspark --spec-draft-n-max 2 \
+  -fa on -c 16384 -np 1 -t 8 -b 2048 -ub 512 -ctk f16 -ctv f16 \
+  --jinja --reasoning-effort high --host 127.0.0.1 --port 8080 --no-webui
+```
+
+测 K=3 新验证路径时设置 `GGML_CUDA_INK_CTRL_MMVF=1` 并改为 `--spec-draft-n-max 3`。`LLAMA_DSPARK_PACKED_DRAWS=0` 恢复旧草稿采样；`GGML_CUDA_INK_MIGRATE=0` 关闭整组主模型迁移入口。
+
+证据与工具位于 [mi210-tools/eval/inkling/gsq-rco-iq3s/](../../../mi210-tools/eval/inkling/gsq-rco-iq3s/)：`main-model-results.json`、`dspark-results.json`、保留逐请求原始 timings 和输出哈希的 `server-rounds.json`、模型及补丁哈希、算子探针和 `bench_server.py`。公开副本把机器路径改为占位符，不含 SSH 连接配置或模型权重。
+
+共享 GPU 上请按 [运行规范](../../mi210/method.md#6-共享-gpu) 排队。设置模型环境变量后，可用以下命令运行同一提示集；每次使用不同的 TAG，结果默认写到当前目录的 `bench-results/`：
+
+```bash
+GGML_CUDA_INK_CTRL_MMVF=0 BENCH_K=2 \
+  python "$EVAL_DIR/bench_server.py" dspark k2-run1 ./build/bin
+```
+
+`EVAL_DIR` 指向上述工具目录；`BENCH_TEMP`、`BENCH_TOKENS`、`BENCH_PROMPTS`、`BENCH_SERVER_ARGS`（JSON 参数数组）可覆盖采样和测试设置。发布的脚本只改了输入路径、参数检查及原生速度字段的记录方式，性能数字来自保留哈希的原始实验脚本。

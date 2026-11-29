@@ -1,0 +1,169 @@
+{
+    "clean_base": "b12720 / 33aeb17f85869279e3821f746bc645357139bc2c",
+    "patches_applied_in_order": [
+        {
+            "sha256": "f55b323490af9d2f24e66b677fbbd8638f2e1064732f254625850be25c449e3f"
+        },
+        {
+            "sha256": "90b1cdcd7dbe8b18ba5a2fb19ae07ba42fa2f9fa21923f3ea512c8d0e89e4b30"
+        }
+    ],
+    "checks": [
+        {
+            "path": "common/speculative.cpp",
+            "matches_measured_source": true,
+            "sha256": "e493f2c48b9b5f182332ac1eb57e80ae5ff205567ba21dc0094d19d51e4d954d"
+        },
+        {
+            "path": "ggml/src/ggml-cuda/ggml-cuda.cu",
+            "matches_measured_source": true,
+            "sha256": "5bfc362b24f797e242af43490a4cfc53313fbb3d0824e040f45fc6b5c23ac068"
+        },
+        {
+            "path": "ggml/src/ggml-cuda/inkling-attn.cu",
+            "matches_measured_source": true,
+            "sha256": "12b566ffce01e4a03e411f0780123c8023150fe63b0c88c84115db1963306d1b"
+        },
+        {
+            "path": "ggml/src/ggml-cuda/inkling-attn.cuh",
+            "matches_measured_source": true,
+            "sha256": "02913cdedf896b2b86a5d942c127a2819f13a3186fee1749a5c2f43771d5c364"
+        },
+        {
+            "path": "ggml/src/ggml-cuda/inkling-fattn.cu",
+            "matches_measured_source": true,
+            "sha256": "01d63bddb6d424a1178e8eb38c6a2209216ad82837356fab1dcdc1ec494f37c7"
+        },
+        {
+            "path": "ggml/src/ggml-cuda/inkling-fattn.cuh",
+            "matches_measured_source": true,
+            "sha256": "59e2a2d0a30d4a2632ab4b81226d6bedaf46e97a16db42ea041495c3dda45db6"
+        },
+        {
+            "path": "ggml/src/ggml-cuda/inkling-fuse.cu",
+            "matches_measured_source": true,
+            "sha256": "a91a756cabfc3138fd502ead89294361e247855f587d0724c8110b3c85d75181"
+        },
+        {
+            "path": "ggml/src/ggml-cuda/inkling-fuse.cuh",
+            "matches_measured_source": true,
+            "sha256": "70f82bef37e1e5b04d7a14d1b028e1f64db30d484472d6e735edd79527e046b1"
+        },
+        {
+            "path": "ggml/src/ggml-cuda/inkling-gemv.cu",
+            "matches_measured_source": true,
+            "sha256": "a75bd301e9bdba302847a2c319e54eb8fcd1aacb2c2ed42c63f64849b286c540"
+        },
+        {
+            "path": "ggml/src/ggml-cuda/inkling-gemv.cuh",
+            "matches_measured_source": true,
+            "sha256": "815606f911d169b9844181352a104a35e6a5c4631dc98ba9527b20580ab4f39e"
+        },
+        {
+            "path": "ggml/src/ggml-cuda/inkling-loop.cu",
+            "matches_measured_source": true,
+            "sha256": "39cf3fd2496f00299def0127d5ee91309663ad53e929ba0cf6ddc58196e59b32"
+        },
+        {
+            "path": "ggml/src/ggml-cuda/inkling-loop.cuh",
+            "matches_measured_source": true,
+            "sha256": "335e364bed1ebfed0286def6a1f408536f48772e1f66bff1ba30903cee94cb9c"
+        },
+        {
+            "path": "ggml/src/ggml-cuda/inkling-moe.cu",
+            "matches_measured_source": true,
+            "sha256": "fc33c069fc1b2780cb66e999d391ea038716e6f78236086bca89df84d505d3e6"
+        },
+        {
+            "path": "ggml/src/ggml-cuda/inkling-moe.cuh",
+            "matches_measured_source": true,
+            "sha256": "1265c6275053fd945a96cb7b6a37b50422996a919c60f92fce70f7da1aeda429"
+        },
+        {
+            "path": "ggml/src/ggml-cuda/inkling-ops.cu",
+            "matches_measured_source": true,
+            "sha256": "27538cc22b15b011978f35d7e450f239be7d3c5298e93f6f58e4ccaf83c7c609"
+        },
+        {
+            "path": "ggml/src/ggml-cuda/inkling-ops.cuh",
+            "matches_measured_source": true,
+            "sha256": "bf821b9150c94e4fa55d86e55a91073d6f6c77ac64e666ae271a1d76d274753b"
+        },
+        {
+            "path": "ggml/src/ggml-cuda/inkling-pfgemm-kern.cuh",
+            "matches_measured_source": true,
+            "sha256": "ad753a04f170677454e3ae7e8d5e0b295c72dbf57e1d3b30d6e1b72fed1aed80"
+        },
+        {
+            "path": "ggml/src/ggml-cuda/inkling-pfgemm.cu",
+            "matches_measured_source": true,
+            "sha256": "73d23b8b6d55de66df5dd311287049240b0f4b6b4dbc9af057c513ecfca15cfc"
+        },
+        {
+            "path": "ggml/src/ggml-cuda/inkling-pfgemm.cuh",
+            "matches_measured_source": true,
+            "sha256": "50c2df44d365272c24036f47b9012fedf3a1d43b8677b8a9f352d38c833395cf"
+        },
+        {
+            "path": "ggml/src/ggml-cuda/inkling-pfmix.cu",
+            "matches_measured_source": true,
+            "sha256": "108b8f00c8687ffb5da097506a2479034369d80755d0521b94f86cd104919060"
+        },
+        {
+            "path": "ggml/src/ggml-cuda/inkling-pfmix.cuh",
+            "matches_measured_source": true,
+            "sha256": "22273f8799858e2e40b38c608ad142b8f34cfeffdd9cad78eb2016a0e46240f1"
+        },
+        {
+            "path": "ggml/src/ggml-cuda/inkling-pfmoe-kern.cuh",
+            "matches_measured_source": true,
+            "sha256": "6917fc56eea9cfd119b7dbaf8258092056d3d6cc230b67e516c818b016b27ef7"
+        },
+        {
+            "path": "ggml/src/ggml-cuda/inkling-pfmoe.cu",
+            "matches_measured_source": true,
+            "sha256": "2d60322545bde409f6f705a5e1e27ece4086052bac6bc232b2e9d78b09cc23ec"
+        },
+        {
+            "path": "ggml/src/ggml-cuda/inkling-pfmoe.cuh",
+            "matches_measured_source": true,
+            "sha256": "1d2fb000e630378cae14fa71d14d790fc8bfd598bace65a465d351e698e00b6a"
+        },
+        {
+            "path": "ggml/src/ggml-cuda/inkling-pfops.cu",
+            "matches_measured_source": true,
+            "sha256": "45564cae8273f454650b21f58df095c50e648506172e1bdcfd86ad7ea559d247"
+        },
+        {
+            "path": "ggml/src/ggml-cuda/inkling-pfops.cuh",
+            "matches_measured_source": true,
+            "sha256": "862b8c1cd6aa0a72e17844b331865a554f094a638458ef52f6f9d1653e386a23"
+        },
+        {
+            "path": "ggml/src/ggml-cuda/inkling-sbgemv.cu",
+            "matches_measured_source": true,
+            "sha256": "d0ec25585744a085eb1dbc06004609158e96a4aa561b750067686424073615e4"
+        },
+        {
+            "path": "ggml/src/ggml-cuda/inkling-sbgemv.cuh",
+            "matches_measured_source": true,
+            "sha256": "4789daae68d047d5d4ed4be8d93d7fb2118dca6d7c7ed5d46769ea35643177fe"
+        },
+        {
+            "path": "ggml/src/ggml-cuda/inkling-sbmoe.cu",
+            "matches_measured_source": true,
+            "sha256": "e6d8040d178409dd01423ad210c85ded9e151d7f1fd898c71ac21d523f17b156"
+        },
+        {
+            "path": "ggml/src/ggml-cuda/inkling-sbmoe.cuh",
+            "matches_measured_source": true,
+            "sha256": "aed53ce262d92ba7705a588b700e4e6de2c7bea6edbdf450ceebdbbc4f00095b"
+        },
+        {
+            "path": "src/llama-context.cpp",
+            "matches_measured_source": true,
+            "sha256": "b120051e912ef3eca3b84f6b99cf9a327e06b7a78d9f1bd1ea5cf1872ade5689"
+        }
+    ],
+    "all_match": true
+}

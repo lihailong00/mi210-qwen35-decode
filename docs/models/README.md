@@ -11,6 +11,8 @@
 
 ## 每个模型目录里放什么
 
+Inkling 的 GSQ-RCO IQ3_S 配方使用 b12720，与上面的 Unsloth UD-Q8_K_XL 分开记录。主模型 tg128 为 50.81 token/s；BF16 DSpark K=2 的单请求 decode 为 58.53 token/s，见 [IQ3_S 实测与复现](inkling-2-mini/README.md#gsq-rco-iq3_s-b12720)。
+
 | 文件 | 内容 |
 | --- | --- |
 | `README.md` | 概览：模型文件（路径、大小、哈希）、结构要点、上限、结果表、复现命令、文档索引 |

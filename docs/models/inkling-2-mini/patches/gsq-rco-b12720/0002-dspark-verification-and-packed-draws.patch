@@ -1,0 +1,99 @@
+--- a/common/speculative.cpp
++++ b/common/speculative.cpp
+@@ -1378,6 +1378,7 @@
+     // the Markov head reads the context state of the last committed token (Inkling2 f_rnn)
+     // it comes back from the injection as h_nextn, kept for the last ctx_rows positions of each sequence
+     bool has_markov_context = false;
++    bool packed_draws = false;
+     size_t ctx_rows = 0;
+     std::vector<float>     ctx_embd;
+     std::vector<llama_pos> ctx_pos;
+@@ -1402,6 +1403,9 @@
+                 has_markov_context = std::strcmp(buf, "true") == 0;
+             }
+         }
++
++        const char * packed_env = getenv("LLAMA_DSPARK_PACKED_DRAWS");
++        packed_draws = has_markov_context && this->params.p_min == 0.0f && (!packed_env || packed_env[0] != '0');
+ 
+         if (has_markov_context) {
+             ctx_rows = (size_t) block_size + 1;
+@@ -1429,7 +1433,7 @@
+         // the context state is read back from h_nextn at every injected row
+         init({
+             /* .n_draft_max      = */ sample_from_anchor ? block_size : block_size - 1,
+-            /* .backend_sampling = */ true,
++            /* .backend_sampling = */ !packed_draws,
+             /* .dev_features     = */ true,
+             /* .nextn_masked     = */ !has_markov_context,
+         });
+@@ -1523,7 +1527,7 @@
+             i_block_beg[seq_id] = batch.size();
+             n_block    [seq_id] = n_block_tokens;
+             for (int32_t i = 0; i < n_block_tokens; ++i) {
+-                const int32_t idx = batch.add(i == 0 ? dp.id_last : mask_token_id, n + i, seq_id, true);
++                const int32_t idx = batch.add(i == 0 ? dp.id_last : mask_token_id, n + i, seq_id, !packed_draws);
+                 if (state) {
+                     // reserved up front, so the views of the earlier tokens stay valid
+                     GGML_ASSERT(block_state.size() + n_embd_dec <= block_state.capacity());
+@@ -1571,25 +1575,28 @@
+             // bonus-anchor drafts read the mask positions only, like DFlash
+             const int32_t i_draft_beg = sample_from_anchor ? 0 : 1;
+ 
+-            if (sampled[seq_id]) {
+-                // the tokens the graph drew, and the distribution q each one was drawn from
++            if (sampled[seq_id] || packed_draws) {
++                // The Markov graph already returns the greedy token or the probabilistic draw.
++                // Avoid running a second sampler over the same logits.
+                 const float * draws = llama_get_embeddings_nextn(ctx_dft);
+                 GGML_ASSERT(draws && "DSpark draws missing from h_nextn");
+                 for (int32_t i = i_draft_beg; i < n_block_tokens; ++i) {
+                     const float * row = draws + (size_t) (beg + i) * n_embd_dec;
+                     const int32_t n_cand = (int32_t) row[1];
+ 
+-                    auto & q = dp.result_q->emplace_back();
+-                    q.reserve(n_cand);
+-                    for (int32_t k = 0; k < n_cand; ++k) {
+-                        const float p = row[2 + n_cand + k];
+-                        q.push_back({ (llama_token) row[2 + k], std::log(p), p });
++                    if (sampled[seq_id]) {
++                        auto & q = dp.result_q->emplace_back();
++                        q.reserve(n_cand);
++                        for (int32_t k = 0; k < n_cand; ++k) {
++                            const float p = row[2 + n_cand + k];
++                            q.push_back({ (llama_token) row[2 + k], std::log(p), p });
++                        }
+                     }
+                     result.push_back((llama_token) row[0]);
+                 }
+                 if (result.size() < (size_t) params.n_min) {
+                     result.clear();
+-                    dp.result_q->clear();
++                    if (sampled[seq_id]) { dp.result_q->clear(); }
+                 }
+                 continue;
+             }
+--- a/ggml/src/ggml-cuda/ggml-cuda.cu
++++ b/ggml/src/ggml-cuda/ggml-cuda.cu
+@@ -2572,6 +2572,21 @@
+     const int cc        = ggml_cuda_info().devices[ctx.device].cc;
+     const int warp_size = ggml_cuda_info().devices[ctx.device].warp_size;
+ 
++    static const bool ink_ctrl_mmvf = [] {
++        const char * value = getenv("GGML_CUDA_INK_CTRL_MMVF");
++        return !value || value[0] != '0';
++    }();
++    const bool ink_ctrl_shape = (ne00 == 4608 && ne01 == 64) || (ne00 == 64 && ne01 == 2304) ||
++                                (ne00 == 2304 && ne01 == 128);
++    // These thin F32 matrices leave the MFMA kernel with too few blocks on CDNA2.
++    if (ink_ctrl_mmvf && ggml_cuda_ink_migration_enabled(ctx) && src0->type == GGML_TYPE_F32 &&
++        ink_ctrl_shape && ne11 >= 4 && ne11 <= MMVF_MAX_BATCH_SIZE && ne02 == 1 && ne03 == 1 && ne12 == 1 && ne13 == 1 &&
++        ggml_is_contiguous(src0) && ggml_is_contiguous(src1) && ggml_is_contiguous(dst) &&
++        ggml_cuda_is_aligned(src0, 8) && ggml_cuda_is_aligned(src1, 8)) {
++        ggml_cuda_mul_mat_vec_f(ctx, src0, src1, nullptr, dst);
++        return;
++    }
++
+     if (ggml_cuda_should_use_mmvf(src0, cc, warp_size, ne11)) {
+         // The custom vector kernel can be used over batched cuBLAS GEMM.
+         // But this is only faster for GPUs without tensor cores or with a thin src0 matrix (particularly KQV in attention)

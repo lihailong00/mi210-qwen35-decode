@@ -1,0 +1,310 @@
+{
+    "clip": {
+        "cases": 48,
+        "all_cases_fused": true,
+        "bit_exact": true,
+        "sha256": {
+            "clip-reference": "0b6ed4df8a0d2b5a4c5434e7c806afbe2aab55119b1df11754a017387faaebfa",
+            "clip-fused": "0b6ed4df8a0d2b5a4c5434e7c806afbe2aab55119b1df11754a017387faaebfa",
+            "clip-final": "0b6ed4df8a0d2b5a4c5434e7c806afbe2aab55119b1df11754a017387faaebfa"
+        }
+    },
+    "mix": {
+        "cases": 36,
+        "all_cases_fused": true,
+        "max_abs_error": 2.384185791015625e-07,
+        "finite": true,
+        "absolute_tolerance": 2e-05,
+        "passed": true,
+        "cases_detail": [
+            {
+                "states": 2,
+                "queries": 1,
+                "tokens": 1,
+                "max_abs_error": 0.0,
+                "rmse": 0.0,
+                "finite": true
+            },
+            {
+                "states": 2,
+                "queries": 1,
+                "tokens": 7,
+                "max_abs_error": 1.1920928955078125e-07,
+                "rmse": 2.4466292245423574e-08,
+                "finite": true
+            },
+            {
+                "states": 2,
+                "queries": 1,
+                "tokens": 512,
+                "max_abs_error": 1.1920928955078125e-07,
+                "rmse": 2.8848819604346372e-08,
+                "finite": true
+            },
+            {
+                "states": 2,
+                "queries": 2,
+                "tokens": 1,
+                "max_abs_error": 1.1920928955078125e-07,
+                "rmse": 2.428317308646408e-08,
+                "finite": true
+            },
+            {
+                "states": 2,
+                "queries": 2,
+                "tokens": 7,
+                "max_abs_error": 1.1920928955078125e-07,
+                "rmse": 2.6213971840537687e-08,
+                "finite": true
+            },
+            {
+                "states": 2,
+                "queries": 2,
+                "tokens": 512,
+                "max_abs_error": 1.1920928955078125e-07,
+                "rmse": 2.9391851432900677e-08,
+                "finite": true
+            },
+            {
+                "states": 2,
+                "queries": 3,
+                "tokens": 1,
+                "max_abs_error": 1.1920928955078125e-07,
+                "rmse": 1.3154822851684141e-08,
+                "finite": true
+            },
+            {
+                "states": 2,
+                "queries": 3,
+                "tokens": 7,
+                "max_abs_error": 1.1920928955078125e-07,
+                "rmse": 1.6267241267353562e-08,
+                "finite": true
+            },
+            {
+                "states": 2,
+                "queries": 3,
+                "tokens": 512,
+                "max_abs_error": 1.1920928955078125e-07,
+                "rmse": 1.6986799866286126e-08,
+                "finite": true
+            },
+            {
+                "states": 3,
+                "queries": 1,
+                "tokens": 1,
+                "max_abs_error": 0.0,
+                "rmse": 0.0,
+                "finite": true
+            },
+            {
+                "states": 3,
+                "queries": 1,
+                "tokens": 7,
+                "max_abs_error": 0.0,
+                "rmse": 0.0,
+                "finite": true
+            },
+            {
+                "states": 3,
+                "queries": 1,
+                "tokens": 512,
+                "max_abs_error": 0.0,
+                "rmse": 0.0,
+                "finite": true
+            },
+            {
+                "states": 3,
+                "queries": 2,
+                "tokens": 1,
+                "max_abs_error": 0.0,
+                "rmse": 0.0,
+                "finite": true
+            },
+            {
+                "states": 3,
+                "queries": 2,
+                "tokens": 7,
+                "max_abs_error": 0.0,
+                "rmse": 0.0,
+                "finite": true
+            },
+            {
+                "states": 3,
+                "queries": 2,
+                "tokens": 512,
+                "max_abs_error": 0.0,
+                "rmse": 0.0,
+                "finite": true
+            },
+            {
+                "states": 3,
+                "queries": 3,
+                "tokens": 1,
+                "max_abs_error": 0.0,
+                "rmse": 0.0,
+                "finite": true
+            },
+            {
+                "states": 3,
+                "queries": 3,
+                "tokens": 7,
+                "max_abs_error": 0.0,
+                "rmse": 0.0,
+                "finite": true
+            },
+            {
+                "states": 3,
+                "queries": 3,
+                "tokens": 512,
+                "max_abs_error": 0.0,
+                "rmse": 0.0,
+                "finite": true
+            },
+            {
+                "states": 4,
+                "queries": 1,
+                "tokens": 1,
+                "max_abs_error": 0.0,
+                "rmse": 0.0,
+                "finite": true
+            },
+            {
+                "states": 4,
+                "queries": 1,
+                "tokens": 7,
+                "max_abs_error": 2.384185791015625e-07,
+                "rmse": 3.3346359442103776e-08,
+                "finite": true
+            },
+            {
+                "states": 4,
+                "queries": 1,
+                "tokens": 512,
+                "max_abs_error": 2.384185791015625e-07,
+                "rmse": 3.638408977983648e-08,
+                "finite": true
+            },
+            {
+                "states": 4,
+                "queries": 2,
+                "tokens": 1,
+                "max_abs_error": 1.1920928955078125e-07,
+                "rmse": 3.4874665855447136e-08,
+                "finite": true
+            },
+            {
+                "states": 4,
+                "queries": 2,
+                "tokens": 7,
+                "max_abs_error": 2.384185791015625e-07,
+                "rmse": 3.521494781440591e-08,
+                "finite": true
+            },
+            {
+                "states": 4,
+                "queries": 2,
+                "tokens": 512,
+                "max_abs_error": 2.384185791015625e-07,
+                "rmse": 3.5995982392654254e-08,
+                "finite": true
+            },
+            {
+                "states": 4,
+                "queries": 3,
+                "tokens": 1,
+                "max_abs_error": 2.384185791015625e-07,
+                "rmse": 3.7612190001125204e-08,
+                "finite": true
+            },
+            {
+                "states": 4,
+                "queries": 3,
+                "tokens": 7,
+                "max_abs_error": 2.384185791015625e-07,
+                "rmse": 3.234307768758622e-08,
+                "finite": true
+            },
+            {
+                "states": 4,
+                "queries": 3,
+                "tokens": 512,
+                "max_abs_error": 2.384185791015625e-07,
+                "rmse": 3.242575465506866e-08,
+                "finite": true
+            },
+            {
+                "states": 5,
+                "queries": 1,
+                "tokens": 1,
+                "max_abs_error": 0.0,
+                "rmse": 0.0,
+                "finite": true
+            },
+            {
+                "states": 5,
+                "queries": 1,
+                "tokens": 7,
+                "max_abs_error": 0.0,
+                "rmse": 0.0,
+                "finite": true
+            },
+            {
+                "states": 5,
+                "queries": 1,
+                "tokens": 512,
+                "max_abs_error": 0.0,
+                "rmse": 0.0,
+                "finite": true
+            },
+            {
+                "states": 5,
+                "queries": 2,
+                "tokens": 1,
+                "max_abs_error": 0.0,
+                "rmse": 0.0,
+                "finite": true
+            },
+            {
+                "states": 5,
+                "queries": 2,
+                "tokens": 7,
+                "max_abs_error": 0.0,
+                "rmse": 0.0,
+                "finite": true
+            },
+            {
+                "states": 5,
+                "queries": 2,
+                "tokens": 512,
+                "max_abs_error": 0.0,
+                "rmse": 0.0,
+                "finite": true
+            },
+            {
+                "states": 5,
+                "queries": 3,
+                "tokens": 1,
+                "max_abs_error": 0.0,
+                "rmse": 0.0,
+                "finite": true
+            },
+            {
+                "states": 5,
+                "queries": 3,
+                "tokens": 7,
+                "max_abs_error": 0.0,
+                "rmse": 0.0,
+                "finite": true
+            },
+            {
+                "states": 5,
+                "queries": 3,
+                "tokens": 512,
+                "max_abs_error": 0.0,
+                "rmse": 0.0,
+                "finite": true
+            }
+        ]
+    }
+}
